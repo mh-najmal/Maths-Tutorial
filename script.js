@@ -25,6 +25,7 @@ tailwind.config = {
       fontFamily: {
         display: ['"Bricolage Grotesque"', 'sans-serif'],
         body: ['"Inter"', 'sans-serif'],
+        sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace'],
         hand: ['"Caveat"', 'cursive'],
       },
@@ -126,30 +127,119 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // -----------------------------------------------------------------------
-  // 4. SYLLABUS CATEGORY TABS
+  // 4. CORE PILLARS + GLOBAL REACH (pillar panels, region tabs, flap board)
   // -----------------------------------------------------------------------
-  const syllabusTabs = document.querySelectorAll('.syllabus-tab');
-  const syllabusCards = document.querySelectorAll('.syllabus-card');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  syllabusTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      syllabusTabs.forEach(t => {
-        t.classList.remove('bg-brand-yellow', 'text-brand-ink');
-        t.classList.add('bg-white', 'text-brand-ink');
-      });
-      tab.classList.remove('bg-white');
-      tab.classList.add('bg-brand-yellow', 'text-brand-ink');
+  // --- Pillars: accordion on mobile, expanding panels on desktop ---
+  const pillars = Array.from(document.querySelectorAll('.pillar'));
+  const wideScreen = window.matchMedia('(min-width: 1024px)');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-      const category = tab.getAttribute('data-category');
-      syllabusCards.forEach(card => {
-        if (category === 'all' || card.getAttribute('data-category') === category) {
-          card.style.display = 'flex';
-        } else {
-          card.style.display = 'none';
-        }
-      });
+  const setPillar = (pillar, open) => {
+    pillar.classList.toggle('is-open', open);
+    pillar.querySelector('.pillar-head').setAttribute('aria-expanded', String(open));
+  };
+  const openPillar = (pillar, fromClick) => {
+    const isOpen = pillar.classList.contains('is-open');
+    // On mobile a second tap closes it; on desktop one panel always stays open
+    if (isOpen) {
+      if (fromClick && !wideScreen.matches) setPillar(pillar, false);
+      return;
+    }
+    pillars.forEach(p => setPillar(p, p === pillar));
+  };
+
+  pillars.forEach(pillar => {
+    pillar.querySelector('.pillar-head').addEventListener('click', () => openPillar(pillar, true));
+    pillar.addEventListener('mouseenter', () => {
+      if (wideScreen.matches && finePointer.matches) openPillar(pillar, false);
     });
   });
+  wideScreen.addEventListener('change', (e) => {
+    if (e.matches && pillars.length && !pillars.some(p => p.classList.contains('is-open'))) {
+      openPillar(pillars[0], false);
+    }
+  });
+
+  // --- Region tabs for the boarding passes ---
+  const passTabs = Array.from(document.querySelectorAll('.pass-tab'));
+  const selectTab = (tab, moveFocus) => {
+    passTabs.forEach(t => {
+      const on = t === tab;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (panel) panel.hidden = !on;
+    });
+    if (moveFocus) tab.focus();
+    const row = tab.parentElement;
+    if (row.scrollWidth > row.clientWidth) {
+      row.scrollTo({ left: tab.offsetLeft - row.offsetLeft - 8, behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+  };
+  passTabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => selectTab(tab, false));
+    tab.addEventListener('keydown', (e) => {
+      const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: passTabs.length - 1 }[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      selectTab(passTabs[(next + passTabs.length) % passTabs.length], true);
+    });
+  });
+
+  // --- Split-flap "now teaching" board ---
+  const flapRow = document.getElementById('flapRow');
+  if (flapRow) {
+    const WORDS = ['CBSE', 'ICSE · ISC', 'IB DP', 'IB MYP', 'IGCSE', 'A LEVEL', 'GCSE', 'AP CALCULUS', 'SAT MATH', 'COMMON CORE', 'OLYMPIAD', 'STATE BOARD'];
+    const SIZE = 11;
+    const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    const cells = Array.from({ length: SIZE }, () => {
+      const cell = document.createElement('span');
+      cell.className = 'flap';
+      cell.textContent = ' ';
+      flapRow.appendChild(cell);
+      return cell;
+    });
+    const centre = (w) => (' '.repeat(Math.floor((SIZE - w.length) / 2)) + w).padEnd(SIZE, ' ');
+
+    const showWord = (word) => {
+      const target = centre(word);
+      cells.forEach((cell, i) => {
+        const finalChar = target[i];
+        if (reduceMotion) { cell.textContent = finalChar; return; }
+        if (cell.textContent === finalChar && finalChar === ' ') return;
+        let spins = 2 + (i % 3) + Math.floor(Math.random() * 3);
+        const flip = () => {
+          if (cell.animate) {
+            cell.animate([{ transform: 'rotateX(0deg)' }, { transform: 'rotateX(-75deg)' }, { transform: 'rotateX(0deg)' }], { duration: 90 });
+          }
+          if (spins-- > 0) {
+            cell.textContent = GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
+            setTimeout(flip, 70);
+          } else {
+            cell.textContent = finalChar;
+          }
+        };
+        setTimeout(flip, i * 35);
+      });
+    };
+
+    let wordIndex = 0;
+    let flapVisible = true;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => { flapVisible = entry.isIntersecting; }).observe(flapRow);
+    }
+    const cycle = () => {
+      if (flapVisible) {
+        showWord(WORDS[wordIndex]);
+        wordIndex = (wordIndex + 1) % WORDS.length;
+      }
+      setTimeout(cycle, reduceMotion ? 4000 : 2800);
+    };
+    cycle();
+  }
 
   // -----------------------------------------------------------------------
   // 5. "TRY A TRICK" (Multiply by 11 Interactive Widget)
@@ -604,6 +694,211 @@ document.addEventListener('DOMContentLoaded', () => {
       const encodedUrl = `https://wa.me/${targetPhone}?text=${encodeURIComponent(message)}`;
       window.open(encodedUrl, '_blank');
     });
+  }
+
+  // -----------------------------------------------------------------------
+  // 10. HERO CHALKBOARD (self-solving working + chalk-dust cursor trail)
+  // -----------------------------------------------------------------------
+  const heroBoard = document.getElementById('heroBoard');
+  const heroWorking = document.getElementById('heroWorking');
+  const heroProblemNo = document.getElementById('heroProblemNo');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (heroBoard && heroWorking) {
+    const problems = [
+      ['fear ÷ a good teacher', '= fear ÷ ∞', '= <span class="text-brand-yellow">0</span>'],
+      ['confidence = ?', '= patience × practice', '= <span class="text-brand-yellow">unstoppable</span>'],
+      ['"I\'m bad at maths"', '+ seeing <em>why</em> it works', '= <span class="text-brand-yellow">"oh, that\'s easy!"</span>'],
+    ];
+    const LINE_GAP = 1.15; // seconds between lines
+    let current = 0;
+    let timers = [];
+    let boardVisible = true;
+
+    const clearTimers = () => { timers.forEach(clearTimeout); timers = []; };
+    const later = (fn, sec) => timers.push(setTimeout(fn, sec * 1000));
+
+    const writeProblem = () => {
+      clearTimers();
+      heroWorking.classList.remove('chalk-erase');
+      heroWorking.innerHTML = '';
+      if (heroProblemNo) heroProblemNo.textContent = `${current + 1} / ${problems.length}`;
+
+      const lines = problems[current];
+      lines.forEach((html, i) => {
+        const line = document.createElement('div');
+        line.className = 'chalk-write';
+        line.innerHTML = html;
+        line.style.animationDelay = `${i * LINE_GAP}s`;
+        const chars = line.textContent.length;
+        line.style.setProperty('--d', `${0.35 + chars * 0.032}s`);
+        if (i === lines.length - 1) {
+          const tick = document.createElement('span');
+          tick.className = 'chalk-tick';
+          tick.textContent = '✓';
+          tick.style.animationDelay = `${i * LINE_GAP + 0.9}s`;
+          line.appendChild(tick);
+        }
+        heroWorking.appendChild(line);
+      });
+
+      // hold, wipe, move on
+      const hold = lines.length * LINE_GAP + 2.4;
+      later(() => heroWorking.classList.add('chalk-erase'), hold);
+      later(() => {
+        current = (current + 1) % problems.length;
+        if (boardVisible) writeProblem();
+      }, hold + 0.7);
+    };
+
+    if (prefersReducedMotion) {
+      heroWorking.innerHTML = problems[0].map(l => `<div>${l}</div>`).join('');
+    } else {
+      writeProblem();
+
+      // Pause the loop while the hero is scrolled out of view
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(([entry]) => {
+          const wasVisible = boardVisible;
+          boardVisible = entry.isIntersecting;
+          if (boardVisible && !wasVisible) writeProblem();
+          if (!boardVisible) clearTimers();
+        }).observe(heroBoard);
+      }
+
+      // Chalk dust that trails the pointer (desktop pointers only)
+      const canvas = document.getElementById('chalkDust');
+      if (canvas && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let last = null;
+        let running = false;
+
+        const resize = () => {
+          const r = heroBoard.getBoundingClientRect();
+          const dpr = window.devicePixelRatio || 1;
+          canvas.width = r.width * dpr;
+          canvas.height = r.height * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        resize();
+        window.addEventListener('resize', resize);
+
+        const tick = () => {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          particles = particles.filter(p => p.a > 0.02);
+          for (const p of particles) {
+            p.a *= 0.975;
+            p.y += p.vy;
+            ctx.fillStyle = `rgba(234, 248, 237, ${p.a})`;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          if (particles.length) requestAnimationFrame(tick);
+          else running = false;
+        };
+
+        heroBoard.addEventListener('pointermove', (e) => {
+          const r = heroBoard.getBoundingClientRect();
+          const x = e.clientX - r.left;
+          const y = e.clientY - r.top;
+          if (last) {
+            const dx = x - last.x, dy = y - last.y;
+            const n = Math.min(12, Math.hypot(dx, dy) / 3);
+            for (let i = 0; i < n; i++) {
+              const t = i / n;
+              particles.push({
+                x: last.x + dx * t + (Math.random() - 0.5) * 6,
+                y: last.y + dy * t + (Math.random() - 0.5) * 6,
+                r: Math.random() * 1.7 + 0.4,
+                a: 0.5,
+                vy: Math.random() * 0.25 + 0.05,
+              });
+            }
+            if (particles.length > 600) particles.splice(0, particles.length - 600);
+          }
+          last = { x, y };
+          if (!running && particles.length) { running = true; requestAnimationFrame(tick); }
+        });
+        heroBoard.addEventListener('pointerleave', () => { last = null; });
+      }
+    }
+  }
+
+  // -----------------------------------------------------------------------
+  // 11. ANIMATED FLOATING ACTION BUTTON (CONNECT US SPEED DIAL)
+  // -----------------------------------------------------------------------
+  const fabContainer = document.getElementById('fabContainer');
+  const fabTrigger = document.getElementById('fabTrigger');
+  const fabBackdrop = document.getElementById('fabBackdrop');
+  const fabTeaser = document.getElementById('fabTeaser');
+  const fabLinks = document.querySelectorAll('.fab-btn');
+
+  if (fabContainer && fabTrigger) {
+    const toggleFab = (forceState) => {
+      const isOpen = typeof forceState === 'boolean' 
+        ? forceState 
+        : !fabContainer.classList.contains('is-open');
+
+      if (isOpen) {
+        fabContainer.classList.add('is-open');
+        fabTrigger.setAttribute('aria-expanded', 'true');
+        fabTrigger.setAttribute('aria-label', 'Close connect menu');
+        if (fabBackdrop) fabBackdrop.classList.add('is-active');
+        if (fabTeaser) fabTeaser.classList.remove('is-visible');
+      } else {
+        fabContainer.classList.remove('is-open');
+        fabTrigger.setAttribute('aria-expanded', 'false');
+        fabTrigger.setAttribute('aria-label', 'Connect with us');
+        if (fabBackdrop) fabBackdrop.classList.remove('is-active');
+      }
+    };
+
+    fabTrigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleFab();
+    });
+
+    if (fabBackdrop) {
+      fabBackdrop.addEventListener('click', () => {
+        toggleFab(false);
+      });
+    }
+
+    // Close when clicking anywhere outside
+    document.addEventListener('click', (e) => {
+      if (fabContainer.classList.contains('is-open') && !fabContainer.contains(e.target)) {
+        toggleFab(false);
+      }
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && fabContainer.classList.contains('is-open')) {
+        toggleFab(false);
+        fabTrigger.focus();
+      }
+    });
+
+    // Close smoothly when an action option is clicked
+    fabLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        setTimeout(() => toggleFab(false), 220);
+      });
+    });
+
+    // Gentle initial teaser prompt on page load
+    if (fabTeaser) {
+      setTimeout(() => {
+        if (!fabContainer.classList.contains('is-open')) {
+          fabTeaser.classList.add('is-visible');
+          setTimeout(() => {
+            fabTeaser.classList.remove('is-visible');
+          }, 4500);
+        }
+      }, 1800);
+    }
   }
 
 });

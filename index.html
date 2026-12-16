@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maths Tutorial | Online Maths Learning Platform</title>
-  <meta name="description" content="Maths is not a nightmare anymore, we just teach it differently. 1-on-1 and small batch online maths coaching covering CBSE, ICSE, IB, Cambridge, US Common Core, and UK GCSE.">
+  <meta name="description" content="Unlock the Joy of Mathematics. 1-on-1 and small batch online maths coaching covering CBSE, ICSE, IB, Cambridge, US Common Core, and UK GCSE.">
   <meta name="keywords" content="Maths Tutorial, online math coaching, CBSE maths, IB mathematics, IGCSE math, mental math tricks, vedic math, math anxiety">
   
   <!-- Favicon using SVG Logo Data URI -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23FFE600'/><path d='M 28 54 L 38 49 L 46 72 L 58 35 L 76 35' fill='none' stroke='%23111111' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><line x1='67' y1='24' x2='67' y2='46' stroke='%23111111' stroke-width='8' stroke-linecap='round'/></svg>">
 
-  <!-- Google Fonts: Bricolage Grotesque (Headlines), Inter (Body), JetBrains Mono (Numbers/Labels), Caveat (Doodles) -->
+  <!-- Google Fonts: Bricolage Grotesque (headings), Inter (body), JetBrains Mono (labels/numbers), Caveat (chalk & handwriting) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800;900&family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800;900&family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -56,9 +56,18 @@
         </span>
       </a>
 
+      <!-- Desktop section links -->
+      <nav class="hidden lg:flex items-center gap-7 font-display font-semibold text-[15px] text-brand-ink/80" aria-label="Main">
+        <a href="#values" class="hover:text-brand-orange transition-colors">How we teach</a>
+        <a href="#syllabus" class="hover:text-brand-orange transition-colors">Syllabus</a>
+        <a href="#try-a-trick" class="hover:text-brand-orange transition-colors">Try a trick</a>
+        <a href="#sample-classes" class="hover:text-brand-orange transition-colors">Sample classes</a>
+        <a href="#faq" class="hover:text-brand-orange transition-colors">FAQ</a>
+      </nav>
+
       <!-- Right: Connect Us Button (Redirects to Start Your Free Demo Section) -->
       <a href="#contact" class="font-display font-extrabold text-xs sm:text-sm md:text-base px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl border-2 border-brand-ink bg-brand-yellow hover:bg-brand-orange hover:text-white transition-all shadow-brutal hover:shadow-brutal-hover flex items-center gap-1.5 sm:gap-2 flex-shrink-0 text-brand-ink group">
-        <span>Connect Us</span>
+        <span>Contact</span>
         <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
         </svg>
@@ -70,336 +79,84 @@
   <main class="flex-grow">
     
     <!-- ========================================================================= -->
-    <!-- SECTION 1: HERO SECTION                                                   -->
-    <!-- Inspired by payy.webp layout: Bold typography, high energy, split action   -->
+    <!-- SECTION 1: HERO — "THE CHALKBOARD"                                         -->
+    <!-- Framed blackboard aligned to the same 7xl container as every section.      -->
+    <!-- Right column "solves" a short equation in chalk, erases it, and repeats.   -->
     <!-- ========================================================================= -->
-    <section class="relative pt-8 pb-16 sm:pt-14 sm:pb-24 md:pt-20 md:pb-32 overflow-hidden border-b-2 border-brand-ink" id="hero">
-      
-      <!-- Floating Ambient Student Photos on Desktop (Low Opacity, Interactive on Hover) -->
-      <div class="hidden xl:block absolute inset-0 pointer-events-none select-none overflow-hidden z-0" aria-hidden="true">
-        <!-- Photo 1: Top-Left Flank -->
-        <!-- <div class="absolute top-12 left-4 2xl:left-12 w-48 2xl:w-56 aspect-[4/3] rounded-2xl border-2 border-brand-ink/30 bg-white p-1.5 shadow-brutal-sm opacity-25 hover:opacity-90 hover:border-brand-ink transition-all duration-300 -rotate-6 hover:rotate-0 hover:scale-105 pointer-events-auto">
-          <img src="images/student-1.jpg" alt="Student learning math online" class="w-full h-full object-cover rounded-xl" loading="lazy" />
-          <div class="absolute -bottom-2 right-2 bg-brand-yellow px-2 py-0.5 rounded border border-brand-ink text-[10px] font-mono font-bold text-brand-ink shadow-sm">
-            Live 1-on-1
-          </div>
-        </div> -->
+    <section class="border-b-2 border-brand-ink" id="hero">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-10 sm:pt-8 sm:pb-14 lg:pt-10 lg:pb-16">
 
-        <!-- Photo 2: Top-Right Flank -->
-        <!-- <div class="absolute top-12 right-4 2xl:right-12 w-48 2xl:w-56 aspect-[4/3] rounded-2xl border-2 border-brand-ink/30 bg-white p-1.5 shadow-brutal-sm opacity-25 hover:opacity-90 hover:border-brand-ink transition-all duration-300 rotate-6 hover:rotate-0 hover:scale-105 pointer-events-auto">
-          <img src="images/student-2.jpg" alt="Student enjoying math puzzles" class="w-full h-full object-cover rounded-xl" loading="lazy" />
-          <div class="absolute -bottom-2 left-2 bg-brand-orange text-white px-2 py-0.5 rounded border border-brand-ink text-[10px] font-mono font-bold shadow-sm">
-            Zero Fear
-          </div>
-        </div> -->
-
-      </div>
-
-      <!-- Floating Mathematical Symbols Background (Fluid & pointer-events-none) -->
-      <div class="absolute inset-0 pointer-events-none select-none overflow-hidden z-0" aria-hidden="true">
-        <!-- Symbol: Pi -->
-        <div class="absolute top-8 left-[5%] sm:top-12 sm:left-[8%] font-serif text-4xl sm:text-5xl md:text-7xl font-bold text-brand-ink/10 math-float-1">
-          &pi;
-        </div>
-        <!-- Symbol: Summation -->
-        <div class="absolute top-20 right-[6%] sm:top-28 sm:right-[10%] font-serif text-5xl sm:text-6xl md:text-8xl font-bold text-brand-orange/15 math-float-2">
-          &sum;
-        </div>
-        <!-- Symbol: Radical / Square Root -->
-        <div class="absolute bottom-20 left-[8%] sm:bottom-24 sm:left-[14%] font-serif text-5xl sm:text-7xl md:text-9xl font-bold text-brand-yellow/30 math-float-3">
-          &radic;
-        </div>
-        <!-- Symbol: Infinity -->
-        <div class="absolute top-1/2 right-[4%] sm:right-[6%] font-serif text-4xl sm:text-5xl md:text-7xl font-bold text-brand-ink/10 math-float-4">
-          &infin;
-        </div>
-        <!-- Symbol: Division -->
-        <div class="absolute bottom-12 right-[18%] sm:bottom-16 sm:right-[24%] font-serif text-4xl sm:text-6xl md:text-7xl font-bold text-brand-orange/15 math-float-5">
-          &divide;
-        </div>
-        <!-- Symbol: Integral -->
-        <div class="absolute top-28 left-[24%] sm:top-36 sm:left-[30%] font-serif text-4xl sm:text-5xl md:text-7xl font-bold text-brand-ink/10 math-float-2">
-          &int;
-        </div>
-        <!-- Geometry Doodle: Triangle with angle arc -->
-        <svg class="absolute bottom-24 left-[28%] sm:bottom-32 sm:left-[32%] w-16 h-16 sm:w-24 sm:h-24 stroke-brand-ink/15 fill-none math-float-4" viewBox="0 0 100 100">
-          <polygon points="10,90 90,90 65,20" stroke-width="2"/>
-          <path d="M 30 90 A 20 20 0 0 0 38 80" stroke-width="2"/>
-          <text x="42" y="85" font-family="Caveat" font-size="16" fill="rgba(17,19,23,0.3)">&theta;</text>
+        <!-- SVG filter that roughens chalk strokes -->
+        <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+          <filter id="chalkRough"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6"/></filter>
         </svg>
-        <!-- Geometry Doodle: Coordinate Axes & Parabola -->
-        <svg class="absolute top-20 right-[35%] w-24 h-24 sm:w-28 sm:h-28 stroke-brand-ink/15 fill-none math-float-3 hidden md:block" viewBox="0 0 100 100">
-          <line x1="10" y1="50" x2="90" y2="50" stroke-width="1.5"/>
-          <line x1="50" y1="10" x2="50" y2="90" stroke-width="1.5"/>
-          <path d="M 20 20 Q 50 80 80 20" stroke-width="2" stroke="#FF5416" stroke-opacity="0.3"/>
-          <text x="82" y="48" font-family="JetBrains Mono" font-size="10" fill="rgba(17,19,23,0.3)">x</text>
-          <text x="54" y="16" font-family="JetBrains Mono" font-size="10" fill="rgba(17,19,23,0.3)">y</text>
-        </svg>
-      </div>
 
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        <!-- Top Pill Tag -->
-        <div class="flex justify-center mb-4 sm:mb-5 reveal-item">
-          <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-brand-yellow border-2 border-brand-ink shadow-brutal text-[10px] min-[400px]:text-xs sm:text-sm font-mono font-bold text-brand-ink max-w-full text-center">
-            <span class="inline-block w-2 h-2 rounded-full bg-brand-orange animate-pulse flex-shrink-0"></span>
-            <span class="truncate">ONLINE MATHS LEARNING PLATFORM</span>
-          </div>
-        </div>
+        <!-- Wooden frame (ink outline + brutal shadow ties it to the rest of the site) -->
+        <div class="hero-frame rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal-lg p-2 pb-4 sm:p-3 sm:pb-5 relative">
 
-        <!-- Main Headline (Title & Sub-title with standard impressive typography) -->
-        <div class="text-center max-w-5xl mx-auto reveal-item">
-          <!-- Title: Standard impressive hero size, balanced line spacing -->
-          <h1 class="font-display font-black text-2xl min-[375px]:text-[1.65rem] min-[420px]:text-3xl sm:text-4xl md:text-[2.85rem] lg:text-[3.35rem] xl:text-[3.75rem] tracking-tight text-brand-ink leading-[1.22] sm:leading-[1.24] md:leading-[1.26] break-words">
-            <span class="block">Mathematics</span>
-            <span class="block mt-1 sm:mt-1.5 md:mt-2">is not a nightmare anymore</span>
-            <span class="relative inline-block text-brand-orange mt-2 sm:mt-3 md:mt-4">
-              <span class="relative z-10">we just teach it differently</span>
-              <!-- Handwritten brush underline doodle -->
-              <svg class="absolute -bottom-1.5 sm:-bottom-2.5 left-0 w-full h-2.5 sm:h-4 text-brand-yellow pointer-events-none" viewBox="0 0 250 20" fill="none" preserveAspectRatio="none">
-                <path d="M 3 14 Q 60 2, 125 12 T 247 8" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </h1>
+          <div class="hero-board relative overflow-hidden rounded-xl sm:rounded-2xl" id="heroBoard">
+            <canvas id="chalkDust" class="absolute inset-0 w-full h-full pointer-events-none z-0" aria-hidden="true"></canvas>
 
-          <!-- Sub-title with flanking Student Images (Left & Right) -->
-          <div class="mt-4 sm:mt-5 flex items-center justify-center gap-3 sm:gap-5 md:gap-8 max-w-4xl mx-auto px-2">
-            
-            <!-- Student Image 3 (Left of Sub-title) -->
-            <!-- <div class="group relative w-20 min-[400px]:w-24 sm:w-32 md:w-40 aspect-[4/3] rounded-2xl border-2 border-brand-ink/30 bg-white p-1 sm:p-1.5 shadow-brutal-sm opacity-40 hover:opacity-100 hover:border-brand-ink transition-all duration-300 -rotate-3 hover:rotate-0 hover:scale-105 cursor-pointer flex-shrink-0">
-              <div class="w-full h-full rounded-xl overflow-hidden bg-brand-cream-border">
-                <img src="images/student-3.jpg" alt="High school student mastering geometry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
-              </div>
-              <div class="absolute -bottom-2 right-1 sm:right-2 bg-brand-yellow px-1.5 sm:px-2 py-0.5 rounded border border-brand-ink text-[9px] sm:text-[10px] font-mono font-bold text-brand-ink shadow-sm whitespace-nowrap">
-                Step-by-Step Logic
-              </div>
-            </div> -->
-
-            <!-- Sub-title Text -->
-            <p class="font-mono text-xs sm:text-sm md:text-base font-bold text-brand-ink-muted leading-relaxed flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-center">
-              <span>1-on-1 Live Sessions</span>
-              <span class="text-brand-orange hidden min-[480px]:inline">&bull;</span>
-              <span>Any Grades any syllabus</span>
-            </p>
-
-            <!-- Student Image 4 (Right of Sub-title) -->
-            <!-- <div class="group relative w-20 min-[400px]:w-24 sm:w-32 md:w-40 aspect-[4/3] rounded-2xl border-2 border-brand-ink/30 bg-white p-1 sm:p-1.5 shadow-brutal-sm opacity-40 hover:opacity-100 hover:border-brand-ink transition-all duration-300 rotate-3 hover:rotate-0 hover:scale-105 cursor-pointer flex-shrink-0">
-              <div class="w-full h-full rounded-xl overflow-hidden bg-brand-cream-border">
-                <img src="images/student-4.jpg" alt="Happy student solving algebra problem" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
-              </div>
-              <div class="absolute -bottom-2 left-1 sm:left-2 bg-brand-orange text-white px-1.5 sm:px-2 py-0.5 rounded border border-brand-ink text-[9px] sm:text-[10px] font-mono font-bold shadow-sm whitespace-nowrap">
-                Zero Fear Moments
-              </div>
-            </div> -->
-
-          </div>
-        </div>
-
-        <!-- HERO CENTERPIECE: The Interactive "Anti-Nightmare Blackboard Canvas" -->
-        <div class="mt-4 sm:mt-5 max-w-4xl mx-auto reveal-item">
-          <div class="bg-brand-chalkboard rounded-2xl sm:rounded-3xl border-3 sm:border-4 border-brand-ink shadow-brutal-xl overflow-hidden relative text-white">
-            
-            <!-- Chalkboard Header Bar -->
-            <div class="bg-brand-chalkboard-card px-4 sm:px-6 py-3 sm:py-3.5 border-b-2 border-white/10 flex flex-wrap items-center justify-between gap-2.5">
-              <div class="flex items-center gap-2 font-mono text-[11px] sm:text-xs text-brand-yellow">
-                <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-red-400 border border-black/30"></span>
-                <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-yellow-400 border border-black/30"></span>
-                <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-green-400 border border-black/30"></span>
-                <span class="ml-1 sm:ml-2 font-bold tracking-wider text-brand-chalk text-[10px] sm:text-xs">LIVE CLASSROOM SIMULATION</span>
-              </div>
-              <div class="flex items-center gap-1.5 sm:gap-2 font-mono text-[10px] sm:text-xs flex-wrap">
-                <span class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md bg-white/10 text-white/90">Curriculum: Any Country</span>
-                <!-- <span class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md bg-brand-yellow text-brand-ink font-bold">100% Intuitive</span> -->
-              </div>
+            <!-- Faint ghosts of earlier, half-erased lessons -->
+            <div class="hero-ghosts" aria-hidden="true">
+              <span style="top:6%;right:5%;transform:rotate(-3deg)">&int; f(x) dx</span>
+              <span style="top:7%;left:42%;transform:rotate(2deg)">x&sup2; + 2x + 1</span>
+              <span style="bottom:9%;left:38%;transform:rotate(-2deg)">&pi;r&sup2;</span>
+              <span style="bottom:14%;right:4%;transform:rotate(4deg)">&radic;49 = 7</span>
             </div>
 
-            <!-- Chalkboard Interactive Workspace -->
-            <div class="p-4 min-[420px]:p-6 sm:p-8 md:p-10 relative">
-              <!-- Chalk dust subtle texture overlay -->
-              <div class="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-white via-transparent to-transparent pointer-events-none"></div>
+            <div class="relative z-10 grid lg:grid-cols-12 gap-8 lg:gap-0 items-center px-5 py-8 min-[420px]:px-7 sm:px-10 sm:py-12 lg:px-14 lg:py-14">
 
-              <div class="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center relative z-10">
-                
-                <!-- Left: Interactive Pythagoras Intuition Model -->
-                <div class="md:col-span-7 space-y-3 sm:space-y-4">
-                  <!-- <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-yellow font-mono text-xs">
-                    <span>✨ Interactive Visual Proof</span>
-                  </div> -->
+              <!-- Left: message + actions -->
+              <div class="lg:col-span-7 lg:pr-12">
+                <!-- <p class="hero-in font-hand text-xl sm:text-2xl text-brand-yellow/90" style="animation-delay:.05s">Today's lesson:</p> -->
 
-                  <h3 class="font-display text-xl min-[400px]:text-2xl sm:text-3xl font-bold tracking-tight text-white leading-tight">
-                    Why does <span class="text-brand-yellow font-mono font-extrabold">a² + b² = c²</span>?
-                  </h3>
-                  
-                  <p class="font-body text-xs sm:text-sm md:text-base text-gray-300 leading-relaxed">
-                    In traditional school, you memorized the letters. Here, you see the actual physical squares fit together like puzzle pieces!
-                  </p>
+                <h1 class="hero-in mt-1 font-display font-extrabold text-white tracking-tight leading-[1.04] text-[2.15rem] min-[400px]:text-4xl sm:text-5xl xl:text-6xl" style="animation-delay:.15s">
+                  Every child can be <br class="hidden sm:block">
+                  <span class="relative inline-block text-brand-yellow">good<svg class="hero-underline absolute left-0 -bottom-1.5 sm:-bottom-2 w-full h-3 sm:h-4" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C50 4 120 18 196 8" stroke="#FFE600" stroke-width="5" fill="none" stroke-linecap="round" filter="url(#chalkRough)"/></svg></span> at maths.
+                </h1>
 
-                  <!-- Dynamic SVG Interactive Triangle -->
-                  <div class="bg-black/40 rounded-xl sm:rounded-2xl p-3 sm:p-4 border border-white/10 flex flex-col items-center justify-center">
-                    <svg viewBox="0 0 320 180" class="w-full max-w-xs h-auto" id="heroPythagorasSvg">
-                      <!-- Grid lines -->
-                      <defs>
-                        <pattern id="chalkGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-                          <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-                        </pattern>
-                      </defs>
-                      <rect width="320" height="180" fill="url(#chalkGrid)" rx="8" />
+                <p class="hero-in mt-4 sm:mt-5 max-w-xl font-body text-base sm:text-lg text-white/70 leading-relaxed" style="animation-delay:.3s">
+                  Live 1-on-1 classes with a mentor. Any grade, any syllabus.
+                </p>
 
-                      <!-- Triangle Base (b = 4 units -> 80px) and Height (a = 3 units -> 60px) -->
-                      <rect x="120" y="130" width="80" height="40" fill="rgba(255, 230, 0, 0.25)" stroke="#FFE600" stroke-width="2" stroke-dasharray="3 3"/>
-                      <text x="150" y="155" fill="#FFE600" font-family="JetBrains Mono" font-size="11" font-weight="bold">b² = 16</text>
-
-                      <!-- Square on side 'a': width 60px, height 60px to the left -->
-                      <rect x="60" y="70" width="60" height="60" fill="rgba(255, 84, 22, 0.3)" stroke="#FF5416" stroke-width="2" stroke-dasharray="3 3"/>
-                      <text x="75" y="105" fill="#FF5416" font-family="JetBrains Mono" font-size="11" font-weight="bold">a² = 9</text>
-
-                      <!-- Hypotenuse Triangle -->
-                      <polygon points="120,70 120,130 200,130" fill="rgba(255,255,255,0.12)" stroke="#FFFFFF" stroke-width="2.5"/>
-                      
-                      <!-- Right angle mark -->
-                      <polyline points="120,120 130,120 130,130" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
-
-                      <!-- Hypotenuse label -->
-                      <text x="165" y="95" fill="#4ADE80" font-family="JetBrains Mono" font-size="12" font-weight="bold">c² = 25</text>
-                    </svg>
-
-                    <!-- Interactive Slider to alter triangle -->
-                    <div class="w-full mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs font-mono text-gray-300">
-                      <span>Side a: <strong class="text-brand-orange" id="sideAVal">3</strong></span>
-                      <span>Side b: <strong class="text-brand-yellow" id="sideBVal">4</strong></span>
-                      <span>Hypotenuse c: <strong class="text-green-400" id="sideCVal">5</strong></span>
-                    </div>
-                  </div>
+                <div class="hero-in mt-6 sm:mt-8 flex flex-col min-[420px]:flex-row flex-wrap gap-3" style="animation-delay:.45s">
+                  <a href="https://wa.me/918943437235?text=Hi%20Maths%20Tutorial!%20I%27d%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-brand-yellow text-brand-ink border-2 border-brand-ink shadow-brutal-orange font-display font-bold text-base sm:text-lg hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all">
+                    Book a free demo class
+                    <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+                  </a>
+                  <a href="#try-a-trick" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl border-2 border-white/35 text-white font-display font-bold text-base sm:text-lg hover:bg-white/10 hover:border-white/60 transition-colors">
+                    Try a 2-second trick
+                  </a>
                 </div>
 
-                <!-- Right: Quick Teacher Note Doodle Card -->
-                <div class="md:col-span-5 bg-white/5 rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-white/10 space-y-3 sm:space-y-4">
-                  <!-- <div class="flex items-center gap-3">
-                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-brand-yellow text-brand-ink flex items-center justify-center font-display font-extrabold text-base sm:text-lg flex-shrink-0">
-                      MT
-                    </div>
-                    <div>
-                      <h4 class="font-display font-bold text-white text-sm sm:text-base">Mentor's Log</h4>
-                      <p class="font-mono text-[11px] sm:text-xs text-brand-yellow">"From Fear to Formula"</p>
-                    </div>
-                  </div> -->
+                <p class="hero-in mt-6 sm:mt-8 font-mono text-[10px] sm:text-[11px] tracking-[0.14em] text-white/40" style="animation-delay:.6s">
+                  CBSE &middot; ICSE &middot; IB &middot; CAMBRIDGE &middot; COMMON CORE &middot; GCSE
+                </p>
+              </div>
 
-                  <p class="font-hand text-lg sm:text-xl text-yellow-100 leading-snug">
-                    "When students actually touch the logic, they smile instead of sweating. Math isn't hard; bad teaching is!"
-                  </p>
-
-                  <div class="pt-2 border-t border-white/10 flex flex-col gap-2 font-mono text-[11px] sm:text-xs text-gray-300">
-                    <div class="flex items-center gap-2">
-                      <span class="text-green-400">&check;</span>
-                      <span>No robotic formula cramming</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <span class="text-green-400">&check;</span>
-                      <span>Real-life visual examples</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                      <span class="text-green-400">&check;</span>
-                      <span>Patience & warm encouragement</span>
-                    </div>
-                  </div>
-
-                  <!-- Live Active Students Counter Badge -->
-                  <div class="bg-brand-yellow/15 rounded-xl p-2.5 sm:p-3 border border-brand-yellow/30 flex items-center justify-between gap-2">
-                    <span class="font-mono text-[11px] sm:text-xs text-brand-yellow">Live Batches:</span>
-                    <span class="font-mono text-[11px] sm:text-xs font-bold text-white bg-brand-orange px-2 py-0.5 rounded">All Timezones</span>
-                  </div>
+              <!-- Right: self-solving chalk working (decorative) -->
+              <div class="lg:col-span-5 lg:pl-12 lg:border-l lg:border-dashed lg:border-white/15" aria-hidden="true">
+                <div class="flex items-center justify-between font-mono text-[10px] sm:text-[11px] tracking-[0.18em] text-white/35 mb-3">
+                  <span>WORKING</span><span id="heroProblemNo">1 / 3</span>
                 </div>
-
+                <div id="heroWorking" class="chalk-text font-hand text-[1.6rem] min-[400px]:text-3xl xl:text-[2.1rem] leading-[1.4] min-h-[8.5rem] sm:min-h-[9.5rem]"></div>
               </div>
 
             </div>
+          </div>
 
+          <!-- Chalk tray: chalk pieces + duster resting on the frame -->
+          <div class="absolute left-6 sm:left-12 right-6 sm:right-12 bottom-1 sm:bottom-1.5 flex items-end gap-3 sm:gap-5 pointer-events-none" aria-hidden="true">
+            <span class="block w-10 sm:w-14 h-2 sm:h-2.5 rounded-full bg-[#F4F1E8] shadow-sm rotate-1"></span>
+            <span class="block w-7 sm:w-9 h-2 sm:h-2.5 rounded-full bg-brand-yellow shadow-sm -rotate-2"></span>
+            <span class="block w-5 sm:w-6 h-2 sm:h-2.5 rounded-full bg-[#F9A8D4] shadow-sm"></span>
+            <span class="ml-auto block w-16 sm:w-20 h-3 sm:h-3.5 rounded-sm bg-[#2B2B2B] border-t-[3px] border-[#C08A55]"></span>
           </div>
         </div>
 
-        <!-- ACTION BUTTONS: High Impact Split Dock (Responsive Grid) -->
-        <!-- <div class="mt-10 sm:mt-16 max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 reveal-item"> -->
-          
-          <!-- Button 1: WhatsApp Connect -->
-          <!-- <a href="https://wa.me/918943437235?text=Hello%20Maths%20Tutorial!%20I%20would%20like%20to%20book%20a%20free%20demo%20class%20for%20my%20child." target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-brand-yellow border-3 border-brand-ink shadow-brutal hover:shadow-brutal-hover hover:translate-x-0.5 hover:translate-y-0.5 transition-all text-brand-ink">
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-brand-ink text-brand-yellow flex items-center justify-center flex-shrink-0"> -->
-                <!-- WhatsApp SVG icon -->
-                <!-- <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24">
-                  <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                </svg>
-              </div>
-              <div class="min-w-0">
-                <span class="block font-display font-extrabold text-base sm:text-lg leading-tight truncate">Chat on WhatsApp</span>
-                <span class="block font-mono text-[11px] sm:text-xs text-brand-ink-muted truncate">Instant Doubt & Demo</span>
-              </div>
-            </div>
-            <span class="text-lg sm:text-xl font-bold flex-shrink-0">&rarr;</span>
-          </a> -->
-
-          <!-- Button 2: Call Direct -->
-          <!-- <a href="tel:+918943437235" class="group flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-brand-ink border-3 border-brand-ink shadow-brutal hover:shadow-brutal-hover hover:translate-x-0.5 hover:translate-y-0.5 transition-all text-white">
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-brand-yellow text-brand-ink flex items-center justify-center flex-shrink-0"> -->
-                <!-- Phone SVG -->
-                <!-- <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
-                </svg>
-              </div>
-              <div class="min-w-0">
-                <span class="block font-display font-extrabold text-base sm:text-lg leading-tight truncate">Call Mentor Directly</span>
-                <span class="block font-mono text-[11px] sm:text-xs text-brand-yellow truncate">+91 89434 37235</span>
-              </div>
-            </div>
-            <span class="text-lg sm:text-xl font-bold text-brand-yellow flex-shrink-0">&rarr;</span>
-          </a> -->
-
-          <!-- Button 3: Instagram Profile -->
-          <!-- <a href="https://www.instagram.com/maths_tutorial?rpxt=MWVlb2t0enM4czRpag==" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-brand-cream-light border-3 border-brand-ink shadow-brutal hover:shadow-brutal-hover hover:translate-x-0.5 hover:translate-y-0.5 transition-all text-brand-ink sm:col-span-2 lg:col-span-1">
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center flex-shrink-0 shadow-sm"> -->
-                <!-- Instagram SVG -->
-                <!-- <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                </svg>
-              </div>
-              <div class="min-w-0">
-                <span class="block font-display font-extrabold text-base sm:text-lg leading-tight truncate">Follow on Instagram</span>
-                <span class="block font-mono text-[11px] sm:text-xs text-brand-ink-muted truncate">@maths_tutorial · Daily Tips</span>
-              </div>
-            </div>
-            <span class="text-lg sm:text-xl font-bold flex-shrink-0">&rarr;</span>
-          </a> -->
-
-        <!-- </div> -->
-
       </div>
-
-      <!-- ANIMATED SINE WAVE (Positioned right under Hero section) -->
-      <div class="mt-12 sm:mt-18 md:mt-24 w-full overflow-hidden leading-none relative">
-        <div class="flex items-center justify-center mb-2 px-3">
-          <span class="font-mono text-[10px] sm:text-xs font-bold text-brand-ink/60 bg-brand-cream px-2.5 sm:px-3 py-1 rounded-full border border-brand-ink/20 text-center max-w-full">
-            f(x) = sin(x) · Seamless Continuity Across Continents
-          </span>
-        </div>
-        <svg class="w-full h-14 sm:h-20 md:h-24 text-brand-ink" viewBox="0 0 1200 120" preserveAspectRatio="none">
-          <!-- Static coordinate zero baseline -->
-          <line x1="0" y1="60" x2="1200" y2="60" stroke="#111317" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.3"/>
-          <!-- Animated Sine Wave Path with Hot Orange Dash -->
-          <path d="M 0 60 Q 150 0, 300 60 T 600 60 T 900 60 T 1200 60" fill="none" stroke="#FF5416" stroke-width="4" stroke-linecap="round" class="animated-sine-wave"/>
-          <!-- Shadow wave in yellow -->
-          <path d="M 0 60 Q 150 120, 300 60 T 600 60 T 900 60 T 1200 60" fill="none" stroke="#FFE600" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
-          
-          <!-- Critical coordinate markers -->
-          <circle cx="150" cy="60" r="4" fill="#111317"/>
-          <circle cx="300" cy="60" r="4" fill="#111317"/>
-          <circle cx="450" cy="60" r="4" fill="#111317"/>
-          <circle cx="600" cy="60" r="4" fill="#111317"/>
-          <circle cx="750" cy="60" r="4" fill="#111317"/>
-          <circle cx="900" cy="60" r="4" fill="#111317"/>
-          <circle cx="1050" cy="60" r="4" fill="#111317"/>
-        </svg>
-      </div>
+    </section>
 
 
     <!-- ========================================================================= -->
@@ -469,28 +226,29 @@
     <!-- ========================================================================= -->
     <!-- SECTION 3: CHAPTER ONE (The Problem & Our Promise)                        -->
     <!-- ========================================================================= -->
-    <!-- <section class="py-14 sm:py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="chapter-one"> -->
+    <section class="border-b-2 border-brand-ink" id="chapter-one">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header
       <div class="max-w-3xl reveal-item">
         <div class="inline-flex items-center gap-2 font-mono text-xs font-bold text-brand-orange bg-brand-orange/10 px-3 py-1 rounded-full border border-brand-orange/20 mb-3">
           <span>CHAPTER 01</span>
         </div>
-        <h2 class="font-display font-extrabold text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight leading-tight">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] text-balance">
           The Math Nightmare is Real. <br class="hidden sm:inline"/>
           <span class="wavy-underline">Here is How We Wake You Up.</span>
         </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
+        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted text-balance">
           For millions of students worldwide, math isn’t just a subject; it’s an anxiety trigger that causes sweaty palms, blank memory, and a false belief: &ldquo;I am just not a math person.&rdquo;
         </p>
       </div> -->
 
       <!-- Narrative Grid: Problem vs Solution -->
-      <div class="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch">
         
         <!-- The Problem Card -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl p-5 min-[420px]:p-6 sm:p-8 md:p-10 border-3 border-brand-ink shadow-brutal flex flex-col justify-between relative overflow-hidden tilt-card reveal-item">
-          <div class="absolute -top-2 -right-2 sm:-top-3 sm:-right-3 w-12 h-12 sm:w-16 sm:h-16 bg-red-100 rounded-full flex items-center justify-center font-display font-black text-xl sm:text-2xl text-red-600 border-2 border-brand-ink rotate-12 flex-shrink-0">
+        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl p-5 min-[420px]:p-6 sm:p-8 md:p-10 border-2 border-brand-ink shadow-brutal flex flex-col justify-between relative overflow-hidden tilt-card reveal-item">
+          <div class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 sm:w-14 sm:h-14 bg-red-100 rounded-full flex items-center justify-center font-display font-black text-xl sm:text-2xl text-red-600 border-2 border-brand-ink rotate-12 flex-shrink-0">
             &times;
           </div>
 
@@ -502,11 +260,11 @@
               Memorize, Panic, and Forget
             </h3>
 
-            <p class="mt-3 sm:mt-4 font-body text-xs sm:text-sm md:text-base text-brand-ink-muted leading-relaxed">
+            <p class="mt-3 sm:mt-4 font-body text-sm md:text-base text-brand-ink-muted leading-relaxed">
               Traditional classrooms move fast to finish the syllabus. When you don't understand <em>why</em> a formula works, you resort to blind memorization. One tricky exam question appears, the memorized template breaks, and panic sets in.
             </p>
 
-            <div class="mt-5 sm:mt-6 space-y-2.5 sm:space-y-3 font-mono text-xs sm:text-sm">
+            <div class="mt-5 sm:mt-6 space-y-2.5 sm:space-y-3 font-body text-sm">
               <div class="flex items-start gap-2.5 sm:gap-3 p-2.5 sm:p-3 rounded-xl bg-red-50/70 border border-red-200 text-red-950">
                 <span class="text-red-500 font-bold flex-shrink-0">&times;</span>
                 <span>Told to "just follow the steps" without grasping the logic</span>
@@ -528,8 +286,8 @@
         </div>
 
         <!-- The Promise Card -->
-        <div class="bg-brand-yellow rounded-2xl sm:rounded-3xl p-5 min-[420px]:p-6 sm:p-8 md:p-10 border-3 border-brand-ink shadow-brutal flex flex-col justify-between relative overflow-hidden tilt-card reveal-item">
-          <div class="absolute -top-2 -right-2 sm:-top-3 sm:-right-3 w-12 h-12 sm:w-16 sm:h-16 bg-brand-ink rounded-full flex items-center justify-center font-display font-black text-xl sm:text-2xl text-brand-yellow border-2 border-brand-ink -rotate-12 flex-shrink-0">
+        <div class="bg-brand-yellow rounded-2xl sm:rounded-3xl p-5 min-[420px]:p-6 sm:p-8 md:p-10 border-2 border-brand-ink shadow-brutal flex flex-col justify-between relative overflow-hidden tilt-card reveal-item">
+          <div class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 sm:w-14 sm:h-14 bg-brand-ink rounded-full flex items-center justify-center font-display font-black text-xl sm:text-2xl text-brand-yellow border-2 border-brand-ink -rotate-12 flex-shrink-0">
             &check;
           </div>
 
@@ -541,11 +299,11 @@
               See the Logic. Own the Mastery.
             </h3>
 
-            <p class="mt-3 sm:mt-4 font-body text-xs sm:text-sm md:text-base text-brand-ink leading-relaxed">
+            <p class="mt-3 sm:mt-4 font-body text-sm md:text-base text-brand-ink leading-relaxed">
               We deconstruct math into intuitive visual models and clever shortcuts. When you understand the geometric and logical origin of an equation, you don't have to memorize it—you can re-derive it anytime, with complete confidence.
             </p>
 
-            <div class="mt-5 sm:mt-6 space-y-2.5 sm:space-y-3 font-mono text-xs sm:text-sm">
+            <div class="mt-5 sm:mt-6 space-y-2.5 sm:space-y-3 font-body text-sm">
               <div class="flex items-start gap-2.5 sm:gap-3 p-2.5 sm:p-3 rounded-xl bg-white/90 border-2 border-brand-ink text-brand-ink">
                 <span class="text-green-600 font-bold text-base sm:text-lg flex-shrink-0">&check;</span>
                 <span>Visual representations & interactive physical models</span>
@@ -567,345 +325,291 @@
         </div>
 
       </div>
+      </div>
     </section>
 
     <!-- ========================================================================= -->
-    <!-- SECTION 4: OUR VALUES (Numbered Cards 01-04)                              -->
+    <!-- SECTION 4: CORE PILLARS — colour-block panels that expand                 -->
+    <!-- Desktop: 4 vertical panels, hovered/clicked one widens to tell its story. -->
+    <!-- Mobile: compact accordion, one pillar open at a time.                     -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="values">
-      
-      <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto reveal-item">
-        <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
-          Core Pillars
-        </span>
-        <h2 class="font-display font-black text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight mt-3">
-          Our Four Non-Negotiable Values
-        </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
-          Every single session at Maths Tutorial is engineered around these four foundational pedagogical rules.
-        </p>
+    <section class="border-b-2 border-brand-ink" id="values">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-12 gap-3 lg:gap-10 items-end reveal-item">
+          <div class="lg:col-span-7">
+            <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
+              Core Pillars
+            </span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] mt-3 text-balance">
+              Four promises, kept in every single class.
+            </h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-base sm:text-lg text-brand-ink-muted text-balance lg:pb-1">
+            Not something we switch on for demos. It's how every session runs, from Grade 1 to Grade 12.
+          </p>
+        </div>
+
+        <div class="pillars mt-8 sm:mt-12 reveal-item" id="pillars">
+
+          <!-- 01 -->
+          <article class="pillar is-open" style="--bg:#FFE600;--fg:#111317">
+            <button type="button" class="pillar-head" aria-expanded="true" aria-controls="pillar-body-1" id="pillar-head-1">
+              <span class="pillar-num">01</span>
+              <span class="pillar-title">Hands-on activities</span>
+              <span class="pillar-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="pillar-body" id="pillar-body-1" role="region" aria-labelledby="pillar-head-1">
+              <div>
+                <div class="pillar-inner">
+                  <svg class="pillar-art" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 100 L100 100 L72 28 Z"/>
+                    <path d="M38 100 A 18 18 0 0 0 44 86"/>
+                    <path d="M72 28 L72 100" stroke-dasharray="5 6"/>
+                    <circle cx="72" cy="28" r="4" fill="currentColor"/>
+                  </svg>
+                  <h3 class="pillar-h3">Hands-on activities</h3>
+                  <p class="pillar-text">We never teach theory in a vacuum. Paper folding for conic sections, live GeoGebra graphs, real objects for fractions. Students get to <em>touch</em> the maths.</p>
+                  <span class="pillar-tag">Visual manipulatives</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="pillar" style="--bg:#FF5416;--fg:#FFFFFF">
+            <button type="button" class="pillar-head" aria-expanded="false" aria-controls="pillar-body-2" id="pillar-head-2">
+              <span class="pillar-num">02</span>
+              <span class="pillar-title">Speed &amp; Vedic tricks</span>
+              <span class="pillar-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="pillar-body" id="pillar-body-2" role="region" aria-labelledby="pillar-head-2">
+              <div>
+                <div class="pillar-inner">
+                  <svg class="pillar-art" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M66 12 L30 66 L58 66 L50 108 L90 50 L62 50 Z"/>
+                    <path d="M96 22 l10 10 M106 22 l-10 10"/>
+                    <path d="M14 88 h12 M20 82 v12"/>
+                  </svg>
+                  <h3 class="pillar-h3">Speed &amp; Vedic tricks</h3>
+                  <p class="pillar-text">Shortcuts to square numbers, multiply big numbers and check algebra in your head, faster than typing it into a calculator.</p>
+                  <span class="pillar-tag">Mental maths</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="pillar" style="--bg:#FFFDF9;--fg:#111317">
+            <button type="button" class="pillar-head" aria-expanded="false" aria-controls="pillar-body-3" id="pillar-head-3">
+              <span class="pillar-num">03</span>
+              <span class="pillar-title">Personal attention</span>
+              <span class="pillar-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="pillar-body" id="pillar-body-3" role="region" aria-labelledby="pillar-head-3">
+              <div>
+                <div class="pillar-inner">
+                  <svg class="pillar-art" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="38" cy="40" r="13"/>
+                    <path d="M14 92 C14 70 62 70 62 92"/>
+                    <circle cx="84" cy="48" r="10"/>
+                    <path d="M66 96 C66 78 102 78 102 96"/>
+                    <path d="M50 22 C66 8 88 12 92 30" stroke-dasharray="5 6"/>
+                  </svg>
+                  <h3 class="pillar-h3">Personal attention</h3>
+                  <p class="pillar-text">1-on-1 coaching or micro-batches of 3&ndash;4. Your child's pace, gaps and strengths shape the lesson plan, not the textbook's.</p>
+                  <span class="pillar-tag">Tailored mentorship</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="pillar" style="--bg:#15241C;--fg:#EAF8ED">
+            <button type="button" class="pillar-head" aria-expanded="false" aria-controls="pillar-body-4" id="pillar-head-4">
+              <span class="pillar-num">04</span>
+              <span class="pillar-title">Flexible timing</span>
+              <span class="pillar-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="pillar-body" id="pillar-body-4" role="region" aria-labelledby="pillar-head-4">
+              <div>
+                <div class="pillar-inner">
+                  <svg class="pillar-art" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="60" cy="60" r="42"/>
+                    <ellipse cx="60" cy="60" rx="18" ry="42" stroke-dasharray="5 6"/>
+                    <path d="M18 60 h84" stroke-dasharray="5 6"/>
+                    <path d="M60 34 V60 L78 70" stroke="#FFE600"/>
+                  </svg>
+                  <h3 class="pillar-h3">Flexible timing</h3>
+                  <p class="pillar-text">Classes in every time zone, planned around school, sports and exams, with easy rescheduling when life happens.</p>
+                  <span class="pillar-tag">Any time zone</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
-
-      <!-- Values Grid 01 - 04 (Responsive 1 -> 2 -> 4 Columns) -->
-      <div class="mt-10 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-        
-        <!-- Card 01: Activities -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border-3 border-brand-ink shadow-brutal flex flex-col justify-between tilt-card reveal-item group">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-ink">01</span>
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-brand-yellow border-2 border-brand-ink flex items-center justify-center text-brand-ink group-hover:rotate-6 transition-transform flex-shrink-0">
-                <!-- Compass / Ruler SVG -->
-                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-                </svg>
-              </div>
-            </div>
-
-            <h3 class="font-display font-bold text-lg min-[400px]:text-xl sm:text-2xl text-brand-ink mt-4 sm:mt-6">
-              Hands-On Activities
-            </h3>
-            <p class="mt-2.5 sm:mt-3 font-body text-xs sm:text-sm md:text-base text-brand-ink-muted leading-relaxed">
-              We never teach theory in a vacuum. From folding paper to grasp conic sections, to dynamic GeoGebra graphs, students touch the math with live experiments.
-            </p>
-          </div>
-
-          <div class="mt-5 sm:mt-6 pt-4 border-t border-brand-cream-border font-mono text-xs font-semibold text-brand-orange flex items-center gap-1">
-            <span>Visual Manipulatives</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Card 02: Tricks -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border-3 border-brand-ink shadow-brutal flex flex-col justify-between tilt-card reveal-item group">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-orange">02</span>
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-brand-orange text-white border-2 border-brand-ink flex items-center justify-center group-hover:-rotate-6 transition-transform flex-shrink-0">
-                <!-- Lightning SVG -->
-                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                </svg>
-              </div>
-            </div>
-
-            <h3 class="font-display font-bold text-lg min-[400px]:text-xl sm:text-2xl text-brand-ink mt-4 sm:mt-6">
-              Speed & Vedic Tricks
-            </h3>
-            <p class="mt-2.5 sm:mt-3 font-body text-xs sm:text-sm md:text-base text-brand-ink-muted leading-relaxed">
-              Learn calculation shortcuts that let you square numbers, multiply large digits, and verify algebra in your head faster than typing into a calculator.
-            </p>
-          </div>
-
-          <div class="mt-5 sm:mt-6 pt-4 border-t border-brand-cream-border font-mono text-xs font-semibold text-brand-orange flex items-center gap-1">
-            <span>5x Calculation Speed</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Card 03: Personal Attention -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border-3 border-brand-ink shadow-brutal flex flex-col justify-between tilt-card reveal-item group">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-ink">03</span>
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-brand-yellow border-2 border-brand-ink flex items-center justify-center text-brand-ink group-hover:rotate-6 transition-transform flex-shrink-0">
-                <!-- User Heart SVG -->
-                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
-                </svg>
-              </div>
-            </div>
-
-            <h3 class="font-display font-bold text-lg min-[400px]:text-xl sm:text-2xl text-brand-ink mt-4 sm:mt-6">
-              Personal Attention
-            </h3>
-            <p class="mt-2.5 sm:mt-3 font-body text-xs sm:text-sm md:text-base text-brand-ink-muted leading-relaxed">
-              1-on-1 private coaching and hyper-focused micro-batches. Your child’s specific learning speed, weaknesses, and strengths drive the lesson plan.
-            </p>
-          </div>
-
-          <div class="mt-5 sm:mt-6 pt-4 border-t border-brand-cream-border font-mono text-xs font-semibold text-brand-orange flex items-center gap-1">
-            <span>Tailored 1-on-1 Mentorship</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-
-        <!-- Card 04: Flexible Timing -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border-3 border-brand-ink shadow-brutal flex flex-col justify-between tilt-card reveal-item group">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-2xl sm:text-3xl md:text-4xl font-extrabold text-brand-chalkboard">04</span>
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-brand-chalkboard text-brand-yellow border-2 border-brand-ink flex items-center justify-center group-hover:-rotate-6 transition-transform flex-shrink-0">
-                <!-- Clock / Globe SVG -->
-                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
-              </div>
-            </div>
-
-            <h3 class="font-display font-bold text-lg min-[400px]:text-xl sm:text-2xl text-brand-ink mt-4 sm:mt-6">
-              Flexible Timing
-            </h3>
-            <p class="mt-2.5 sm:mt-3 font-body text-xs sm:text-sm md:text-base text-brand-ink-muted leading-relaxed">
-              We operate across all international time zones. Easily schedule classes around school, extracurriculars, or sports with hassle-free rescheduling.
-            </p>
-          </div>
-
-          <div class="mt-5 sm:mt-6 pt-4 border-t border-brand-cream-border font-mono text-xs font-semibold text-brand-orange flex items-center gap-1">
-            <span>Global Timezone Support</span>
-            <span>&rarr;</span>
-          </div>
-        </div>
-
-      </div>
-
     </section>
 
 
     <!-- ========================================================================= -->
-    <!-- SECTION 5: SYLLABUS & COUNTRIES COVERED                                   -->
+    <!-- SECTION 5: GLOBAL REACH — departure board + boarding-pass explorer        -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="syllabus">
-      
-      <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto reveal-item">
-        <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
-          Global Reach
-        </span>
-        <h2 class="font-display font-black text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight mt-3">
-          Any Syllabus. Any Country.
-        </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
-          Our mentors are certified and thoroughly versed in leading educational curricula worldwide. Select a region or board below:
-        </p>
-      </div>
+    <section class="border-b-2 border-brand-ink" id="syllabus">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-      <!-- Syllabus Category Tabs Filter (Wrap-Safe Fluid Pill Tabs) -->
-      <!-- <div class="mt-8 sm:mt-10 flex flex-wrap justify-center gap-1.5 sm:gap-2.5 reveal-item" id="syllabusTabContainer">
-        <button class="syllabus-tab active font-mono text-xs sm:text-sm font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl border-2 border-brand-ink bg-brand-yellow text-brand-ink shadow-brutal transition-all" data-category="all">
-          All Curricula (12+)
-        </button>
-        <button class="syllabus-tab font-mono text-xs sm:text-sm font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl border-2 border-brand-ink bg-white text-brand-ink hover:bg-brand-cream-light shadow-brutal transition-all" data-category="india">
-          🇮🇳 India (CBSE / ICSE / State)
-        </button>
-        <button class="syllabus-tab font-mono text-xs sm:text-sm font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl border-2 border-brand-ink bg-white text-brand-ink hover:bg-brand-cream-light shadow-brutal transition-all" data-category="international">
-          🌐 International (IB / Cambridge)
-        </button>
-        <button class="syllabus-tab font-mono text-xs sm:text-sm font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl border-2 border-brand-ink bg-white text-brand-ink hover:bg-brand-cream-light shadow-brutal transition-all" data-category="us">
-          🇺🇸 USA & Canada (AP / SAT)
-        </button>
-        <button class="syllabus-tab font-mono text-xs sm:text-sm font-bold px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl border-2 border-brand-ink bg-white text-brand-ink hover:bg-brand-cream-light shadow-brutal transition-all" data-category="uk">
-          🇬🇧 UK & Middle East (GCSE / A-Levels)
-        </button>
-      </div> -->
-
-      <!-- Syllabus Grid (Responsive 1 -> 2 -> 3 Columns) -->
-      <div class="mt-8 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6" id="syllabusGrid">
-        
-        <!-- Board 1: CBSE -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="india">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-orange-100 text-brand-orange border border-orange-300">India / Central</span>
-            <span class="font-mono text-xs text-brand-ink-muted">Grades 1 – 12</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">CBSE Board</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            In-depth NCERT mastery, exemplary problem solving, board exam sample papers, and high-scoring step-marking strategies.
+        <div class="text-center max-w-3xl mx-auto reveal-item">
+          <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
+            Global Reach
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] mt-3 text-balance">
+            Any syllabus. Any country.
+          </h2>
+          <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted text-balance">
+            Pick your region. Chances are we're already teaching your board.
           </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">NCERT Exemplar</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Class 10 & 12 Boards</span>
-          </div>
         </div>
 
-        <!-- Board 2: ICSE & ISC -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="india">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-blue-100 text-blue-700 border border-blue-300">India / Council</span>
-            <span class="font-mono text-xs text-brand-ink-muted">Grades 6 – 12</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">ICSE & ISC</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Rigorous Selina & ML Aggarwal conceptual clarity, commercial mathematics, complex proofs, and calculus mastery.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Selina Publishers</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">ML Aggarwal</span>
-          </div>
+        <!-- Split-flap "departures" strip -->
+        <div class="flap-board mt-8 sm:mt-10 reveal-item" aria-hidden="true">
+          <span class="flap-label">NOW<br class="sm:hidden"> TEACHING</span>
+          <span class="flap-row" id="flapRow"></span>
+          <span class="flap-label flap-label-right hidden md:inline">GRADES<br>1&ndash;12</span>
         </div>
 
-        <!-- Board 3: IB (International Baccalaureate) -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="international">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-purple-100 text-purple-700 border border-purple-300">Global / Geneva</span>
-            <span class="font-mono text-xs text-brand-ink-muted">PYP · MYP · DP</span>
+        <!-- Region tabs -->
+        <div class="mt-6 sm:mt-8 reveal-item">
+          <div class="pass-tabs" role="tablist" aria-label="Choose a region">
+            <button type="button" role="tab" class="pass-tab is-active" aria-selected="true" aria-controls="pass-in" id="tab-in">India <span>3</span></button>
+            <button type="button" role="tab" class="pass-tab" aria-selected="false" aria-controls="pass-intl" id="tab-intl" tabindex="-1">International <span>2</span></button>
+            <button type="button" role="tab" class="pass-tab" aria-selected="false" aria-controls="pass-uk" id="tab-uk" tabindex="-1">UK &amp; Gulf <span>2</span></button>
+            <button type="button" role="tab" class="pass-tab" aria-selected="false" aria-controls="pass-us" id="tab-us" tabindex="-1">USA &amp; Canada <span>1</span></button>
+            <button type="button" role="tab" class="pass-tab" aria-selected="false" aria-controls="pass-oly" id="tab-oly" tabindex="-1">Olympiad <span>1</span></button>
           </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">IB (MYP & DP)</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Math AA (Analysis & Approaches) & Math AI (Applications & Interpretation) at Standard Level (SL) and Higher Level (HL).
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Math AA (SL/HL)</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Math AI (SL/HL)</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Internal Assessment</span>
-          </div>
-        </div>
 
-        <!-- Board 4: Cambridge IGCSE & A-Levels -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="international">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 border border-emerald-300">UK / Global</span>
-            <span class="font-mono text-xs text-brand-ink-muted">CIE 0580 / 0606</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">Cambridge IGCSE</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Core & Extended Mathematics, Additional Mathematics (0606), and Cambridge International AS & A Level (Pure 1, 2, 3, Stats, Mechanics).
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">IGCSE Extended</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">A-Level Pure Math</span>
-          </div>
-        </div>
+          <!-- Boarding passes -->
+          <div class="mt-5 sm:mt-6">
 
-        <!-- Board 5: US Common Core & AP -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="us">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-rose-100 text-rose-700 border border-rose-300">United States & Canada</span>
-            <span class="font-mono text-xs text-brand-ink-muted">K-12 & College Board</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">US Common Core & AP</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Pre-Algebra, Algebra 1 & 2, Geometry, Pre-Calculus, AP Calculus AB/BC, and AP Statistics for North American students.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">AP Calculus AB/BC</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">SAT Math Prep</span>
-          </div>
-        </div>
+            <!-- India -->
+            <div class="pass" role="tabpanel" id="pass-in" aria-labelledby="tab-in">
+              <div class="pass-stub">
+                <span class="pass-kicker">Region</span>
+                <span class="pass-code">IN</span>
+                <span class="pass-name">India</span>
+                <span class="pass-meta">3 boards &middot; Grades 1&ndash;12</span>
+                <span class="pass-barcode" aria-hidden="true"></span>
+              </div>
+              <ul class="pass-list">
+                <li>
+                  <div class="pass-row-top"><h3>CBSE</h3><span>Grades 1&ndash;12</span></div>
+                  <p>NCERT mastery, exemplar problems, board sample papers and step-marking strategies that score.</p>
+                  <div class="pass-chips"><span>NCERT Exemplar</span><span>Class 10 &amp; 12 Boards</span></div>
+                </li>
+                <li>
+                  <div class="pass-row-top"><h3>ICSE &amp; ISC</h3><span>Grades 6&ndash;12</span></div>
+                  <p>Selina and ML Aggarwal, commercial maths, proofs and calculus, with real conceptual clarity.</p>
+                  <div class="pass-chips"><span>Selina</span><span>ML Aggarwal</span></div>
+                </li>
+                <li>
+                  <div class="pass-row-top"><h3>State Boards</h3><span>SSLC &middot; HSC</span></div>
+                  <p>Kerala SCERT, Maharashtra SSC, Tamil Nadu and Karnataka, with bilingual explanations when needed.</p>
+                  <div class="pass-chips"><span>SCERT</span><span>Bilingual support</span></div>
+                </li>
+              </ul>
+            </div>
 
-        <!-- Board 6: UK GCSE & Edexcel -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="uk">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-sky-100 text-sky-800 border border-sky-300">United Kingdom</span>
-            <span class="font-mono text-xs text-brand-ink-muted">Edexcel · AQA · OCR</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">UK GCSE & A-Level</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Higher Tier GCSE target grades 8-9, past paper drills, exam technique, and Edexcel Pearson A-Level mechanics and pure math.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Grade 9 Target</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Edexcel Past Papers</span>
-          </div>
-        </div>
+            <!-- International -->
+            <div class="pass" role="tabpanel" id="pass-intl" aria-labelledby="tab-intl" hidden>
+              <div class="pass-stub">
+                <span class="pass-kicker">Region</span>
+                <span class="pass-code">INT</span>
+                <span class="pass-name">International</span>
+                <span class="pass-meta">2 boards &middot; PYP to A Level</span>
+                <span class="pass-barcode" aria-hidden="true"></span>
+              </div>
+              <ul class="pass-list">
+                <li>
+                  <div class="pass-row-top"><h3>IB</h3><span>PYP &middot; MYP &middot; DP</span></div>
+                  <p>Math AA and Math AI at Standard and Higher Level, plus guidance on the Internal Assessment.</p>
+                  <div class="pass-chips"><span>AA SL/HL</span><span>AI SL/HL</span><span>IA support</span></div>
+                </li>
+                <li>
+                  <div class="pass-row-top"><h3>Cambridge IGCSE &amp; A Level</h3><span>0580 &middot; 0606</span></div>
+                  <p>Core and Extended, Additional Mathematics, and AS &amp; A Level Pure, Statistics and Mechanics.</p>
+                  <div class="pass-chips"><span>IGCSE Extended</span><span>A Level Pure</span></div>
+                </li>
+              </ul>
+            </div>
 
-        <!-- Board 7: State Boards (India) -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="india">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 border border-amber-300">Regional India</span>
-            <span class="font-mono text-xs text-brand-ink-muted">Kerala · Maharashtra</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">State Boards (SSLC / HSC)</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Kerala SCERT, Maharashtra SSC, Tamil Nadu State Board, Karnataka SSLC, with bilingual explanation support whenever needed.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">SCERT Books</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Regional High Scores</span>
-          </div>
-        </div>
+            <!-- UK & Gulf -->
+            <div class="pass" role="tabpanel" id="pass-uk" aria-labelledby="tab-uk" hidden>
+              <div class="pass-stub">
+                <span class="pass-kicker">Region</span>
+                <span class="pass-code">UK</span>
+                <span class="pass-name">UK &amp; Gulf</span>
+                <span class="pass-meta">2 boards &middot; GMT &amp; GST friendly</span>
+                <span class="pass-barcode" aria-hidden="true"></span>
+              </div>
+              <ul class="pass-list">
+                <li>
+                  <div class="pass-row-top"><h3>GCSE &amp; A Level</h3><span>Edexcel &middot; AQA &middot; OCR</span></div>
+                  <p>Higher Tier GCSE aiming for grades 8&ndash;9, past-paper drills, exam technique, and A Level Pure and Mechanics.</p>
+                  <div class="pass-chips"><span>Grade 9 target</span><span>Past papers</span></div>
+                </li>
+                <li>
+                  <div class="pass-row-top"><h3>Middle East schools</h3><span>UAE &middot; Saudi &middot; Qatar</span></div>
+                  <p>CBSE International and British curricula for students in Dubai, Abu Dhabi, Riyadh and Doha.</p>
+                  <div class="pass-chips"><span>Gulf timings</span><span>Weekend classes</span></div>
+                </li>
+              </ul>
+            </div>
 
-        <!-- Board 8: Middle East CBSE & British Curricula -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="uk">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-teal-100 text-teal-800 border border-teal-300">UAE · Saudi · Qatar</span>
-            <span class="font-mono text-xs text-brand-ink-muted">Gulf Timezone Friendly</span>
-          </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">Middle East Curricula</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            Tailored schedules for students in Dubai, Abu Dhabi, Riyadh, and Doha following CBSE International and British schools.
-          </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Gulf Timings</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Weekend Classes</span>
-          </div>
-        </div>
+            <!-- USA & Canada -->
+            <div class="pass" role="tabpanel" id="pass-us" aria-labelledby="tab-us" hidden>
+              <div class="pass-stub">
+                <span class="pass-kicker">Region</span>
+                <span class="pass-code">US</span>
+                <span class="pass-name">USA &amp; Canada</span>
+                <span class="pass-meta">K&ndash;12 &middot; College Board</span>
+                <span class="pass-barcode" aria-hidden="true"></span>
+              </div>
+              <ul class="pass-list">
+                <li>
+                  <div class="pass-row-top"><h3>Common Core &amp; AP</h3><span>K&ndash;12</span></div>
+                  <p>Pre-Algebra, Algebra 1 &amp; 2, Geometry, Pre-Calculus, AP Calculus AB/BC and AP Statistics.</p>
+                  <div class="pass-chips"><span>AP Calculus AB/BC</span><span>SAT Math</span></div>
+                </li>
+              </ul>
+            </div>
 
-        <!-- Board 9: Mental Math & Olympiads -->
-        <div class="syllabus-card bg-brand-cream-light rounded-2xl p-5 sm:p-6 border-3 border-brand-ink shadow-brutal tilt-card reveal-item" data-category="international">
-          <div class="flex items-center justify-between">
-            <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-yellow-200 text-brand-ink border border-brand-ink">Enrichment</span>
-            <span class="font-mono text-xs text-brand-ink-muted">All Ages</span>
+            <!-- Olympiad -->
+            <div class="pass" role="tabpanel" id="pass-oly" aria-labelledby="tab-oly" hidden>
+              <div class="pass-stub">
+                <span class="pass-kicker">Track</span>
+                <span class="pass-code">&#9733;</span>
+                <span class="pass-name">Enrichment</span>
+                <span class="pass-meta">All ages &middot; Any board</span>
+                <span class="pass-barcode" aria-hidden="true"></span>
+              </div>
+              <ul class="pass-list">
+                <li>
+                  <div class="pass-row-top"><h3>Olympiad &amp; speed maths</h3><span>All ages</span></div>
+                  <p>IMO, Kangaroo, AMC 8/10 and SASMO preparation, plus Vedic maths for lightning-fast calculation.</p>
+                  <div class="pass-chips"><span>Olympiad drills</span><span>Vedic maths</span></div>
+                </li>
+              </ul>
+            </div>
+
           </div>
-          <h3 class="font-display font-bold text-xl sm:text-2xl text-brand-ink mt-3">Olympiad & Speed Math</h3>
-          <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2 leading-relaxed">
-            IMO (International Math Olympiad), Kangaroo Math, AMC 8/10, SASMO, and Vedic Math calculation certifications.
+
+          <p class="mt-5 text-center font-body text-sm sm:text-base text-brand-ink-muted">
+            Don't see your board?
+            <a href="#contact" class="font-semibold text-brand-ink underline decoration-brand-orange decoration-2 underline-offset-4 hover:text-brand-orange">Ask us, we probably teach it &rarr;</a>
           </p>
-          <div class="mt-4 flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Olympiad Drills</span>
-            <span class="bg-brand-yellow/50 px-2 py-0.5 rounded border border-brand-ink/30">Brain Sharpener</span>
-          </div>
         </div>
 
       </div>
-
-      <!-- Country Badges Banner -->
-      <!-- <div class="mt-8 sm:mt-12 bg-white rounded-2xl p-4 sm:p-6 border-3 border-brand-ink shadow-brutal reveal-item flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 sm:gap-6">
-        <div class="flex items-center gap-3 sm:gap-4">
-          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-display font-extrabold text-xl sm:text-2xl flex-shrink-0">
-            🌍
-          </div>
-          <div>
-            <h4 class="font-display font-bold text-lg sm:text-xl text-brand-ink">Students Enrolled From 15+ Countries</h4>
-            <p class="font-mono text-[11px] sm:text-xs text-brand-ink-muted mt-0.5">India • US • UK • UAE • Canada • Singapore • Australia • Qatar • Germany</p>
-          </div>
-        </div>
-        <a href="#contact" class="font-mono text-xs font-bold px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl border-2 border-brand-ink bg-brand-yellow hover:bg-brand-orange hover:text-white transition-all shadow-brutal text-center flex-shrink-0">
-          Check Schedule For Your Country &rarr;
-        </a>
-      </div> -->
-
     </section>
 
 
@@ -913,23 +617,24 @@
     <!-- SECTION 6: TRY A TRICK (Interactive Widget)                               -->
     <!-- User can type a 2-digit number and watch the visual math addition animate -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="try-a-trick">
+    <section class="border-b-2 border-brand-ink" id="try-a-trick">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto reveal-item">
         <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
           Interactive Demo
         </span>
-        <h2 class="font-display font-black text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight mt-3">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] mt-3 text-balance">
           Try a Trick Right Now
         </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
+        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted text-balance">
           Watch how mental math shortcuts turn complex multiplications into simple additions. Experience the &ldquo;Multiply by 11&rdquo; lightning trick:
         </p>
       </div>
 
       <!-- The Trick Interactive Widget Container -->
-      <div class="mt-8 sm:mt-12 bg-brand-chalkboard text-white rounded-2xl sm:rounded-3xl border-3 sm:border-4 border-brand-ink shadow-brutal-xl overflow-hidden reveal-item">
+      <div class="mt-8 sm:mt-12 bg-brand-chalkboard text-white rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal-xl overflow-hidden reveal-item">
         
         <!-- Widget Top Bar -->
         <div class="bg-brand-chalkboard-card px-4 sm:px-6 py-3 sm:py-4 border-b-2 border-white/10 flex flex-wrap items-center justify-between gap-2.5">
@@ -1069,23 +774,25 @@
 
       </div>
 
+      </div>
     </section>
 
 
     <!-- ========================================================================= -->
     <!-- SECTION 7: SAMPLE CLASS VIDEOS                                            -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="sample-classes">
+    <section class="border-b-2 border-brand-ink" id="sample-classes">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto reveal-item">
         <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
           Inside Our Sessions
         </span>
-        <h2 class="font-display font-black text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight mt-3 break-words">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] mt-3 text-balance">
           Peek Inside a Live Session
         </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
+        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted text-balance">
           Watch brief previews of how our mentors simplify notoriously intimidating concepts into joyful "Aha!" moments.
         </p>
       </div>
@@ -1094,7 +801,7 @@
       <div class="mt-10 sm:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
         
         <!-- Video Card 1 -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-3 border-brand-ink shadow-brutal overflow-hidden flex flex-col justify-between tilt-card reveal-item group cursor-pointer video-card-trigger" data-title="Why Negative &times; Negative = Positive (Visual Proof)" data-topic="Algebra Foundations" data-duration="5:20" data-desc="Forget 'because teacher said so.' See a visual rotation on the number line and balance scale that makes negative multiplications instantly intuitive.">
+        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal overflow-hidden flex flex-col justify-between tilt-card reveal-item group cursor-pointer video-card-trigger" data-title="Why Negative &times; Negative = Positive (Visual Proof)" data-topic="Algebra Foundations" data-duration="5:20" data-desc="Forget 'because teacher said so.' See a visual rotation on the number line and balance scale that makes negative multiplications instantly intuitive.">
           <div class="relative aspect-video bg-brand-chalkboard flex items-center justify-center overflow-hidden border-b-2 border-brand-ink">
             <!-- Background Math Doodles on Blackboard -->
             <svg class="absolute inset-0 w-full h-full opacity-30 stroke-white fill-none" viewBox="0 0 400 225">
@@ -1129,7 +836,7 @@
             <h3 class="font-display font-bold text-lg sm:text-xl text-brand-ink mt-2 group-hover:text-brand-orange transition-colors">
               Why Negative &times; Negative = Positive (Visual Proof)
             </h3>
-            <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2">
+            <p class="font-body text-sm text-brand-ink-muted mt-2">
               The classic question every curious child asks, finally answered with visual vectors and everyday physical analogies.
             </p>
             <div class="mt-4 pt-4 border-t border-brand-cream-border flex items-center justify-between font-mono text-xs font-bold text-brand-ink">
@@ -1140,7 +847,7 @@
         </div>
 
         <!-- Video Card 2 -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-3 border-brand-ink shadow-brutal overflow-hidden flex flex-col justify-between tilt-card reveal-item group cursor-pointer video-card-trigger" data-title="Mastering Quadratic Equations Without Formulas" data-topic="High School Algebra" data-duration="8:45" data-desc="Learn how 'Completing the Square' literally builds a geometric square in your mind. Never get lost in (-b ± √(b² - 4ac)) / 2a ever again.">
+        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal overflow-hidden flex flex-col justify-between tilt-card reveal-item group cursor-pointer video-card-trigger" data-title="Mastering Quadratic Equations Without Formulas" data-topic="High School Algebra" data-duration="8:45" data-desc="Learn how 'Completing the Square' literally builds a geometric square in your mind. Never get lost in (-b ± √(b² - 4ac)) / 2a ever again.">
           <div class="relative aspect-video bg-brand-chalkboard flex items-center justify-center overflow-hidden border-b-2 border-brand-ink">
             <!-- Background Math Doodles on Blackboard -->
             <svg class="absolute inset-0 w-full h-full opacity-30 stroke-white fill-none" viewBox="0 0 400 225">
@@ -1173,7 +880,7 @@
             <h3 class="font-display font-bold text-lg sm:text-xl text-brand-ink mt-2 group-hover:text-brand-orange transition-colors">
               Solving Quadratics with Geometry Blocks
             </h3>
-            <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2">
+            <p class="font-body text-sm text-brand-ink-muted mt-2">
               Transform polynomial equations from a frightening jumble of symbols into tangible geometric blocks that snap together.
             </p>
             <div class="mt-4 pt-4 border-t border-brand-cream-border flex items-center justify-between font-mono text-xs font-bold text-brand-ink">
@@ -1184,7 +891,7 @@
         </div>
 
         <!-- Video Card 3 -->
-        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-3 border-brand-ink shadow-brutal overflow-hidden flex flex-col justify-between tilt-card reveal-item group cursor-pointer video-card-trigger" data-title="Calculus Intuition: The Car Speedometer Metaphor" data-topic="Calculus / AP / IB" data-duration="7:15" data-desc="Derivatives and Integrals explained using your car's odometer and speedometer. Understand instantaneous rate of change and area under curve naturally.">
+        <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal overflow-hidden flex flex-col justify-between tilt-card reveal-item group cursor-pointer video-card-trigger" data-title="Calculus Intuition: The Car Speedometer Metaphor" data-topic="Calculus / AP / IB" data-duration="7:15" data-desc="Derivatives and Integrals explained using your car's odometer and speedometer. Understand instantaneous rate of change and area under curve naturally.">
           <div class="relative aspect-video bg-brand-chalkboard flex items-center justify-center overflow-hidden border-b-2 border-brand-ink">
             <!-- Background Math Doodles on Blackboard -->
             <svg class="absolute inset-0 w-full h-full opacity-30 stroke-white fill-none" viewBox="0 0 400 225">
@@ -1216,7 +923,7 @@
             <h3 class="font-display font-bold text-lg sm:text-xl text-brand-ink mt-2 group-hover:text-brand-orange transition-colors">
               Calculus: Derivatives via Speedometer
             </h3>
-            <p class="font-body text-xs sm:text-sm text-brand-ink-muted mt-2">
+            <p class="font-body text-sm text-brand-ink-muted mt-2">
               Why Newton and Leibniz invented calculus—and how you already understand it every time you glance at your car's dashboard.
             </p>
             <div class="mt-4 pt-4 border-t border-brand-cream-border flex items-center justify-between font-mono text-xs font-bold text-brand-ink">
@@ -1228,11 +935,12 @@
 
       </div>
 
+      </div>
     </section>
 
     <!-- SAMPLE VIDEO INTERACTIVE MODAL (Smooth embedded video simulation) -->
     <div id="videoModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
-      <div class="bg-brand-chalkboard text-white w-full max-w-2xl rounded-2xl sm:rounded-3xl border-3 sm:border-4 border-brand-yellow shadow-2xl overflow-hidden relative animate-in fade-in zoom-in duration-200 my-auto">
+      <div class="bg-brand-chalkboard text-white w-full max-w-2xl rounded-2xl sm:rounded-3xl border-2 border-brand-yellow shadow-2xl overflow-hidden relative animate-in fade-in zoom-in duration-200 my-auto">
         <!-- Close button -->
         <button id="closeVideoModalBtn" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/10 hover:bg-brand-orange text-white flex items-center justify-center border border-white/20 font-bold text-lg sm:text-xl transition-colors">
           &times;
@@ -1247,7 +955,7 @@
           </div>
           <span class="font-mono text-[10px] sm:text-xs text-brand-yellow font-bold uppercase tracking-widest">Interactive Class Preview</span>
           <h4 id="modalVideoTitle" class="font-display font-bold text-lg sm:text-2xl mt-1.5 sm:mt-2 max-w-lg px-2 break-words">Why Negative &times; Negative = Positive</h4>
-          <p id="modalVideoDesc" class="font-body text-xs sm:text-sm text-gray-300 mt-1.5 sm:mt-2 max-w-md px-2">Live concept breakdown with animated whiteboard</p>
+          <p id="modalVideoDesc" class="font-body text-sm text-gray-300 mt-1.5 sm:mt-2 max-w-md px-2">Live concept breakdown with animated whiteboard</p>
           
           <div class="mt-4 sm:mt-6 flex items-center gap-2 sm:gap-3 font-mono text-[11px] sm:text-xs text-gray-400">
             <span>🔴 Live Whiteboard</span>
@@ -1274,23 +982,24 @@
     <!-- SECTION 8: MATHEMATICAL QUIZ CHALLENGE (5 Funny Reasoning Questions)       -->
     <!-- Results & witty explanations shown ONLY after finishing all 5 questions   -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="quiz">
+    <section class="border-b-2 border-brand-ink" id="quiz">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto reveal-item">
         <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
           Test Your Wits
         </span>
-        <h2 class="font-display font-black text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight mt-3 break-words">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] mt-3 text-balance">
           The 5-Question Brain Teaser
         </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
+        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted text-balance">
           Think you are immune to cognitive math traps? 85% of adults get at least 2 wrong! Choose your answers carefully—your scorecard reveals the truth at the end.
         </p>
       </div>
 
       <!-- Quiz Card Container -->
-      <div class="mt-8 sm:mt-12 bg-white rounded-2xl sm:rounded-3xl border-3 border-brand-ink shadow-brutal-xl overflow-hidden reveal-item" id="quizContainer">
+      <div class="mt-8 sm:mt-12 bg-white rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal-xl overflow-hidden reveal-item" id="quizContainer">
         
         <!-- Quiz Progress Bar & Header -->
         <div class="bg-brand-cream-light p-3.5 sm:p-6 border-b-2 border-brand-ink flex flex-wrap items-center justify-between gap-2.5">
@@ -1345,7 +1054,7 @@
         <!-- Quiz Final Results View (Hidden until all 5 questions done) -->
         <div class="p-4 min-[420px]:p-6 sm:p-10 hidden" id="quizResultsStage">
           <div class="text-center space-y-3 sm:space-y-4">
-            <div class="inline-flex w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-brand-yellow border-3 border-brand-ink items-center justify-center font-display font-black text-2xl sm:text-3xl shadow-brutal mx-auto">
+            <div class="inline-flex w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-brand-yellow border-2 border-brand-ink items-center justify-center font-display font-black text-2xl sm:text-3xl shadow-brutal mx-auto">
               🎯
             </div>
             <h3 class="font-display font-black text-2xl sm:text-3xl md:text-4xl text-brand-ink">
@@ -1364,7 +1073,7 @@
             <h4 class="font-display font-bold text-base sm:text-lg text-brand-ink">
               Detailed Mathematical Explanations & Trap Deconstructions:
             </h4>
-            <div class="space-y-2.5 sm:space-y-3 font-mono text-xs sm:text-sm" id="quizExplanationsList">
+            <div class="space-y-2.5 sm:space-y-3 font-body text-sm" id="quizExplanationsList">
               <!-- Dynamically populated -->
             </div>
           </div>
@@ -1385,13 +1094,14 @@
 
       </div>
 
+      </div>
     </section>
 
 
     <!-- ========================================================================= -->
     <!-- SECTION 9: STATS COUNTERS (Animate Smoothly When Scrolled Into View)       -->
     <!-- ========================================================================= -->
-    <section class="py-12 sm:py-16 md:py-24 bg-brand-ink text-brand-cream border-b-2 border-brand-ink" id="stats">
+    <section class="py-12 sm:py-16 lg:py-20 bg-brand-ink text-brand-cream border-b-2 border-brand-ink" id="stats">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 md:gap-8 text-center">
@@ -1441,17 +1151,18 @@
     <!-- ========================================================================= -->
     <!-- SECTION 10: FAQ ACCORDION                                                 -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 border-b-2 border-brand-ink" id="faq">
+    <section class="border-b-2 border-brand-ink" id="faq">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto reveal-item">
         <span class="font-mono text-xs font-bold uppercase tracking-wider text-brand-ink bg-brand-yellow px-3 py-1 rounded-full border border-brand-ink">
           Clear Doubts
         </span>
-        <h2 class="font-display font-black text-3xl min-[400px]:text-4xl sm:text-5xl md:text-6xl text-brand-ink tracking-tight mt-3 break-words">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08] mt-3 text-balance">
           Frequently Asked Questions
         </h2>
-        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted">
+        <p class="mt-3 sm:mt-4 font-body text-base sm:text-lg text-brand-ink-muted text-balance">
           Everything parents and students ask before joining their first session at Maths Tutorial.
         </p>
       </div>
@@ -1460,7 +1171,7 @@
       <div class="mt-10 sm:mt-14 space-y-3.5 sm:space-y-4 reveal-item">
         
         <!-- FAQ 1 -->
-        <div class="faq-item bg-brand-cream-light rounded-2xl border-3 border-brand-ink shadow-brutal overflow-hidden">
+        <div class="faq-item bg-brand-cream-light rounded-2xl border-2 border-brand-ink shadow-brutal overflow-hidden">
           <button class="faq-trigger w-full text-left p-4 min-[420px]:p-5 sm:p-6 font-display font-bold text-base min-[400px]:text-lg sm:text-xl text-brand-ink flex items-center justify-between gap-3 sm:gap-4 focus:outline-none" aria-expanded="false">
             <span class="break-words">My child gets nervous or cries before math exams. Can your method really help?</span>
             <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-mono font-bold text-base sm:text-lg transition-transform duration-300 flex-shrink-0">
@@ -1473,7 +1184,7 @@
         </div>
 
         <!-- FAQ 2 -->
-        <div class="faq-item bg-brand-cream-light rounded-2xl border-3 border-brand-ink shadow-brutal overflow-hidden">
+        <div class="faq-item bg-brand-cream-light rounded-2xl border-2 border-brand-ink shadow-brutal overflow-hidden">
           <button class="faq-trigger w-full text-left p-4 min-[420px]:p-5 sm:p-6 font-display font-bold text-base min-[400px]:text-lg sm:text-xl text-brand-ink flex items-center justify-between gap-3 sm:gap-4 focus:outline-none" aria-expanded="false">
             <span class="break-words">Do you offer 1-on-1 private classes or group sessions?</span>
             <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-mono font-bold text-base sm:text-lg transition-transform duration-300 flex-shrink-0">
@@ -1486,7 +1197,7 @@
         </div>
 
         <!-- FAQ 3 -->
-        <div class="faq-item bg-brand-cream-light rounded-2xl border-3 border-brand-ink shadow-brutal overflow-hidden">
+        <div class="faq-item bg-brand-cream-light rounded-2xl border-2 border-brand-ink shadow-brutal overflow-hidden">
           <button class="faq-trigger w-full text-left p-4 min-[420px]:p-5 sm:p-6 font-display font-bold text-base min-[400px]:text-lg sm:text-xl text-brand-ink flex items-center justify-between gap-3 sm:gap-4 focus:outline-none" aria-expanded="false">
             <span class="break-words">How do you handle different time zones for students outside India?</span>
             <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-mono font-bold text-base sm:text-lg transition-transform duration-300 flex-shrink-0">
@@ -1499,7 +1210,7 @@
         </div>
 
         <!-- FAQ 4 -->
-        <div class="faq-item bg-brand-cream-light rounded-2xl border-3 border-brand-ink shadow-brutal overflow-hidden">
+        <div class="faq-item bg-brand-cream-light rounded-2xl border-2 border-brand-ink shadow-brutal overflow-hidden">
           <button class="faq-trigger w-full text-left p-4 min-[420px]:p-5 sm:p-6 font-display font-bold text-base min-[400px]:text-lg sm:text-xl text-brand-ink flex items-center justify-between gap-3 sm:gap-4 focus:outline-none" aria-expanded="false">
             <span class="break-words">Is there a free demo class before we enroll?</span>
             <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-mono font-bold text-base sm:text-lg transition-transform duration-300 flex-shrink-0">
@@ -1512,7 +1223,7 @@
         </div>
 
         <!-- FAQ 5 -->
-        <div class="faq-item bg-brand-cream-light rounded-2xl border-3 border-brand-ink shadow-brutal overflow-hidden">
+        <div class="faq-item bg-brand-cream-light rounded-2xl border-2 border-brand-ink shadow-brutal overflow-hidden">
           <button class="faq-trigger w-full text-left p-4 min-[420px]:p-5 sm:p-6 font-display font-bold text-base min-[400px]:text-lg sm:text-xl text-brand-ink flex items-center justify-between gap-3 sm:gap-4 focus:outline-none" aria-expanded="false">
             <span class="break-words">What if my child has a school test tomorrow and needs urgent help?</span>
             <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-mono font-bold text-base sm:text-lg transition-transform duration-300 flex-shrink-0">
@@ -1525,7 +1236,7 @@
         </div>
 
         <!-- FAQ 6 -->
-        <div class="faq-item bg-brand-cream-light rounded-2xl border-3 border-brand-ink shadow-brutal overflow-hidden">
+        <div class="faq-item bg-brand-cream-light rounded-2xl border-2 border-brand-ink shadow-brutal overflow-hidden">
           <button class="faq-trigger w-full text-left p-4 min-[420px]:p-5 sm:p-6 font-display font-bold text-base min-[400px]:text-lg sm:text-xl text-brand-ink flex items-center justify-between gap-3 sm:gap-4 focus:outline-none" aria-expanded="false">
             <span class="break-words">What devices do we need for the classes?</span>
             <span class="faq-icon w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-brand-yellow border-2 border-brand-ink flex items-center justify-center font-mono font-bold text-base sm:text-lg transition-transform duration-300 flex-shrink-0">
@@ -1539,15 +1250,17 @@
 
       </div>
 
+      </div>
     </section>
 
 
     <!-- ========================================================================= -->
     <!-- SECTION 11: GET IN TOUCH & DIRECT WHATSAPP INQUIRY                        -->
     <!-- ========================================================================= -->
-    <section class="py-14 sm:py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" id="contact">
+    <section id="contact">
+      <div class="py-12 sm:py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-3 sm:border-4 border-brand-ink shadow-brutal-xl p-5 min-[420px]:p-7 sm:p-10 md:p-12 lg:p-16 relative overflow-hidden">
+      <div class="bg-brand-cream-light rounded-2xl sm:rounded-3xl border-2 border-brand-ink shadow-brutal-xl p-5 min-[420px]:p-7 sm:p-10 md:p-12 lg:p-16 relative overflow-hidden">
         
         <!-- Corner Accent Glow -->
         <div class="absolute -top-16 -right-16 w-56 h-56 bg-brand-yellow/25 rounded-full pointer-events-none blur-3xl" aria-hidden="true"></div>
@@ -1563,7 +1276,7 @@
             </div>
 
             <div class="space-y-3">
-              <!-- <h2 class="font-display font-black text-2xl min-[400px]:text-3xl sm:text-4xl md:text-5xl text-brand-ink tracking-tight leading-tight">
+              <!-- <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-ink tracking-tight leading-[1.08]">
                 Start Your Free <span class="marker-yellow">1-on-1 Demo</span>.
               </h2> -->
               <p class="font-body text-brand-ink-muted text-sm sm:text-base leading-relaxed">
@@ -1649,12 +1362,12 @@
           </div>
 
           <!-- Right Column: Professional Clean Inquiry Form (No dropdowns, Text area, No required) -->
-          <div class="lg:col-span-7 bg-white rounded-xl sm:rounded-2xl p-5 min-[420px]:p-7 sm:p-8 md:p-10 border-2 sm:border-3 border-brand-ink shadow-brutal">
+          <div class="lg:col-span-7 bg-white rounded-xl sm:rounded-2xl p-5 min-[420px]:p-7 sm:p-8 md:p-10 border-2 border-brand-ink shadow-brutal">
             
             <div class="flex flex-wrap items-center justify-between pb-4 border-b border-brand-cream-border gap-2">
               <div>
                 <h3 class="font-display font-black text-lg sm:text-xl text-brand-ink tracking-tight">Quick Inquiry Form</h3>
-                <!-- <p class="font-body text-xs sm:text-sm text-brand-ink-muted">Message directly via WhatsApp &bull; Instant confirmation</p> -->
+                <!-- <p class="font-body text-sm text-brand-ink-muted">Message directly via WhatsApp &bull; Instant confirmation</p> -->
               </div>
               <!-- <span class="font-mono text-[11px] bg-emerald-100 text-emerald-800 font-bold px-3 py-1 rounded-full border border-emerald-300 flex items-center gap-1.5 flex-shrink-0">
                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -1694,7 +1407,7 @@
               <button 
                 type="submit" 
                 id="submitWhatsAppBtn" 
-                class="w-full font-display font-extrabold text-base sm:text-lg py-3.5 sm:py-4 rounded-xl sm:rounded-2xl border-2 sm:border-3 border-brand-ink bg-[#25D366] hover:bg-[#20bd5a] text-white transition-all shadow-brutal hover:shadow-brutal-hover hover:translate-x-0.5 hover:translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer group mt-2"
+                class="w-full font-display font-extrabold text-base sm:text-lg py-3.5 sm:py-4 rounded-xl sm:rounded-2xl border-2 border-brand-ink bg-[#25D366] hover:bg-[#20bd5a] text-white transition-all shadow-brutal hover:shadow-brutal-hover hover:translate-x-0.5 hover:translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer group mt-2"
               >
                 <!-- Real WhatsApp SVG icon -->
                 <svg class="w-6 h-6 fill-current flex-shrink-0 transition-transform group-hover:scale-110" viewBox="0 0 24 24" aria-hidden="true">
@@ -1716,6 +1429,7 @@
 
       </div>
 
+      </div>
     </section>
 
   </main>
@@ -1724,7 +1438,7 @@
   <!-- ========================================================================= -->
   <!-- FOOTER                                                                    -->
   <!-- ========================================================================= -->
-  <footer class="bg-brand-ink text-brand-cream pt-12 sm:pt-16 pb-28 sm:pb-16 border-t-2 border-brand-ink">
+  <footer class="bg-brand-ink text-brand-cream pt-12 sm:pt-16 pb-24 sm:pb-16 border-t-2 border-brand-ink">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-10 pb-10 sm:pb-12 border-b border-white/10">
@@ -1746,22 +1460,24 @@
             Empowering students worldwide with conceptual clarity, mental calculation tricks, and an anxiety-free environment. Because every student can love math when taught the right way.
           </p>
 
-          <p class="font-hand text-lg sm:text-xl text-brand-yellow">
+          <!-- <p class="font-hand text-lg sm:text-xl text-brand-yellow">
             &ldquo;Mathematics is not about numbers or equations: it is about understanding.&rdquo;
-          </p>
+          </p> -->
         </div>
 
         <!-- Quick Links -->
         <div class="md:col-span-3 space-y-2.5 sm:space-y-3 font-mono text-xs">
           <h4 class="font-display font-bold text-white text-sm sm:text-base tracking-wider uppercase">Navigation</h4>
           <ul class="space-y-2 text-gray-400">
-            <li><a href="#hero" class="hover:text-brand-yellow transition-colors">Hero Overview</a></li>
+            <li><a href="#hero" class="hover:text-brand-yellow transition-colors">Home</a></li>
             <li><a href="#chapter-one" class="hover:text-brand-yellow transition-colors">The Problem & Promise</a></li>
             <li><a href="#values" class="hover:text-brand-yellow transition-colors">Our 4 Core Values</a></li>
             <li><a href="#syllabus" class="hover:text-brand-yellow transition-colors">Syllabus & Curricula</a></li>
             <li><a href="#try-a-trick" class="hover:text-brand-yellow transition-colors">Interactive Trick Lab</a></li>
+            <li><a href="#sample-classes" class="hover:text-brand-yellow transition-colors">Sample Classes</a></li>
             <li><a href="#quiz" class="hover:text-brand-yellow transition-colors">5-Question Math Quiz</a></li>
             <li><a href="#faq" class="hover:text-brand-yellow transition-colors">FAQ & Support</a></li>
+            <li><a href="#contact" class="hover:text-brand-yellow transition-colors">Contact</a></li>
           </ul>
         </div>
 
@@ -1808,7 +1524,6 @@
         </div>
         <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
           <!-- <span class="hover:text-gray-300">Designed with &hearts; for Fear-Free Math</span> -->
-          <span class="hidden sm:inline">&bull;</span>
           <a href="#hero" class="hover:text-brand-yellow font-bold">Back to Top &uarr;</a>
         </div>
       </div>
@@ -1818,31 +1533,132 @@
 
 
   <!-- ========================================================================= -->
-  <!-- MOBILE FLOATING ACTION DOCK (Fixed Bottom for thumb reach)                -->
+  <!-- MOBILE FLOATING ACTION DOCK (Replaced by Unified Bottom-Right Animated FAB) -->
   <!-- ========================================================================= -->
+  <!-- 
   <div class="fixed bottom-3 inset-x-2.5 min-[400px]:inset-x-3 sm:hidden z-40 bg-brand-ink/95 backdrop-blur-md rounded-2xl border-2 border-brand-yellow shadow-2xl p-2 flex items-center justify-between gap-1.5 text-white font-mono text-[11px] min-[360px]:text-xs" style="padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px));">
-    <!-- Call -->
     <a href="tel:+918943437235" class="flex-1 py-2 px-1 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 flex items-center justify-center gap-1.5 font-bold transition-colors truncate text-center">
       <svg class="w-3.5 h-3.5 fill-none stroke-current" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
       </svg>
       <span>Call</span>
     </a>
-
-    <!-- WhatsApp -->
     <a href="https://wa.me/918943437235?text=Hi%20Maths%20Tutorial,%20I%20would%20like%20to%20book%20a%20free%20demo%20session!" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-1 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center gap-1.5 font-bold transition-colors shadow-md truncate text-center">
       <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.652-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
       </svg>
       <span>WhatsApp</span>
     </a>
-
-    <!-- Book Demo CTA -->
     <a href="#contact" class="flex-1 py-2 px-1 rounded-xl bg-brand-yellow text-brand-ink flex items-center justify-center gap-1 font-display font-extrabold transition-colors truncate text-center">
       <span>Demo</span>
       <span>&rarr;</span>
     </a>
   </div>
+  -->
+
+  <!-- ========================================================================= -->
+  <!-- ANIMATED FLOATING ACTION BUTTON (CONNECT US SPEED DIAL)                  -->
+  <!-- Inspired by Dribbble micro-interaction animation                        -->
+  <!-- ========================================================================= -->
+  
+  <!-- Backdrop click dismissal layer -->
+  <div id="fabBackdrop" class="fab-backdrop" aria-hidden="true"></div>
+
+  <!-- FAB Container (Fixed Bottom-Right) -->
+  <aside id="fabContainer" class="fab-container" aria-label="Quick Connect Options">
+
+    <!-- Speed Dial Animated Action Items (Shoot upward on click) -->
+    <div id="fabMenu" class="fab-menu" role="menu" aria-orientation="vertical" aria-hidden="true">
+      
+      <!-- Option 1: Direct Call (Top) -->
+      <div class="fab-item" role="none">
+        <!-- <span class="fab-label" id="fabLabelCall">Direct Call</span> -->
+        <a href="tel:+918943437235" 
+           class="fab-btn bg-brand-yellow text-brand-ink hover:bg-brand-orange hover:text-white" 
+           role="menuitem" 
+           aria-labelledby="fabLabelCall" 
+           title="Call +91 89434 37235">
+          <!-- Phone SVG -->
+          <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-none stroke-current" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Option 2: Instagram (Middle) -->
+      <div class="fab-item" role="none">
+        <!-- <span class="fab-label" id="fabLabelIg">Instagram</span> -->
+        <a href="https://www.instagram.com/maths_tutorial?rpxt=MWVlb2t0enM4czRpag==" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="fab-btn bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white" 
+           role="menuitem" 
+           aria-labelledby="fabLabelIg" 
+           title="Follow on Instagram @maths_tutorial">
+          <!-- Instagram SVG -->
+          <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Option 3: WhatsApp (Closest to trigger, shoots out first) -->
+      <div class="fab-item" role="none">
+        <!-- <span class="fab-label" id="fabLabelWa">WhatsApp</span> -->
+        <a href="https://wa.me/918943437235?text=Hi%20Maths%20Tutorial,%20I%20would%20like%20to%20inquire%20about%20classes." 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="fab-btn bg-[#25D366] text-white hover:bg-[#20bd5a]" 
+           role="menuitem" 
+           aria-labelledby="fabLabelWa" 
+           title="Chat on WhatsApp">
+          <!-- WhatsApp SVG -->
+          <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.652-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Main Trigger Button (Connect Us / Close) -->
+    <button id="fabTrigger" 
+            type="button" 
+            class="fab-trigger" 
+            aria-expanded="false" 
+            aria-haspopup="true" 
+            aria-label="Connect with us">
+      
+      <!-- Subtle Pulse Ring Effect (idle) -->
+      <span class="fab-pulse" aria-hidden="true"></span>
+
+      <!-- Live Online Green Indicator Dot -->
+      <span class="fab-status-dot" title="We're online" aria-hidden="true"></span>
+
+      <!-- Teaser Greeting Tooltip -->
+      <span id="fabTeaser" class="fab-teaser" aria-hidden="true">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Connect with us</span>
+      </span>
+
+      <!-- Animated Icon Morph (Connect bubble <-> Close cross) -->
+      <div class="fab-icon-wrapper" aria-hidden="true">
+        <!-- Connect Us Icon (Friendly chat/contact bubble with conversation dots) -->
+        <svg class="fab-icon-connect" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="currentColor" fill-opacity="0.18"></path>
+          <path d="M8 12h.01M12 12h.01M16 12h.01" stroke-width="2.8"></path>
+        </svg>
+
+        <!-- Close Cross Icon (Revealed on active state) -->
+        <svg class="fab-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </div>
+
+    </button>
+
+  </aside>
 
 </body>
 </html>
